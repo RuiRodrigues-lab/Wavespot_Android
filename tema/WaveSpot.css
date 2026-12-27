@@ -1,0 +1,157 @@
+/* ===================================================================== */
+/*  The following CSS was created using Theme Editor.                    */
+/*  To modify this CSS, click "Open Theme Editor".                       */
+/* ===================================================================== */
+
+/* ===================================================================== */
+/*  Root - CSS Variables                                                 */
+/* ===================================================================== */
+
+:root {
+	
+    /* App Settings */
+    --color-background-body: #ffffff;
+    --color-background-login: #ffffff;
+    --header-color: #ffffff;
+	
+    /* Dark Theme */
+    --background-dark-theme: rgba(255, 255, 255, .1);
+    --background-dark-theme-hover: rgba(255, 255, 255, .2);
+}
+
+/* Login and Splash Image */
+
+.login-screen {
+    background-image: url('/WaveSpot/img/WaveSpot.Capturar.JPG');
+    background-size: cover;
+	background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* Login and Splash Color */
+
+.login-screen,
+.layout-native .login-screen {
+    background-color: var(--color-background-login);
+}
+
+.ro-theme-start { }
+
+/* WaveSpot - minimalist modern */
+:root {
+  --font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --color-primary: #0b7285;
+  --color-secondary: #0b7285;
+  --color-background-body: #fafafa;
+  --color-neutral-0: #ffffff;
+  --color-neutral-1: #fafafa;
+  --color-neutral-2: #f4f4f5;
+  --color-neutral-3: #e4e4e7;
+  --color-neutral-5: #a1a1aa;
+  --color-neutral-7: #52525b;
+  --color-neutral-9: #18181b;
+  --border-radius-soft: 12px;
+  --border-radius-rounded: 16px;
+  --shadow-s: none;
+  --shadow-m: none;
+  --shadow-l: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+body, .layout, .content {
+  background-color: var(--color-background-body);
+  color: var(--color-neutral-9);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+.header, .header-top-content {
+  background-color: var(--cartao);
+  box-shadow: none;
+  border-bottom: 1px solid var(--color-neutral-3);
+}
+
+.card, .list-item, .list.list-group > *, .popup-dialog {
+  background-color: var(--cartao);
+  border: 1px solid var(--color-neutral-3);
+  border-radius: var(--border-radius-soft);
+  box-shadow: none;
+}
+
+.btn, .btn-primary, .btn-secondary {
+  border-radius: 999px;
+  box-shadow: none;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.btn-primary { background-color: var(--color-primary); border-color: var(--color-primary); }
+
+.form-control, input.form-control, select.form-control, textarea.form-control {
+  background-color: var(--cartao);
+  border: 1px solid var(--color-neutral-3);
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.form-control:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(11, 114, 133, 0.12);
+}
+
+h1, h2, h3, h4, h5, h6 { font-weight: 600; letter-spacing: -0.01em; }
+
+.text-neutral-7, .ListRecords, .list-item { color: var(--color-neutral-9); }
+
+.bottom-bar, .tabs-header { background-color: var(--cartao); border-top: 1px solid var(--color-neutral-3); box-shadow: none; }
+
+/* Cores dos cartoes e avisos */
+:root {
+  --cartao: #ffffff;
+  --bom-fundo: #e6f4ea;
+  --bom-texto: #1e6b34;
+  --aviso-fundo: #fff4e0;
+  --aviso-texto: #7a4100;
+  --visita-fundo: #e7f5ff;
+  --visita-texto: #1864ab;
+  --barra-fundo: #212529;
+  --barra-acao: #74c0fc;
+  --marca-posicao: #c92a2a;
+  --marca-praia: #0b7285;
+  --marca-tranquila: #2b8a3e;
+}
+
+/* Melhor hora para ir */
+.hora-boa { background-color: var(--bom-fundo); color: var(--bom-texto); }
+
+/* A dica dos dois dedos so faz falta em ecras de toque */
+@media (pointer: fine) { .dica-mapa { display: none; } }
+
+/* Avisos do IPMA no detalhe da praia */
+.aviso-ipma { margin: 12px 0 0 0; padding: 12px 16px; border-radius: 12px; border-left: 6px solid; font-size: 14px; text-align: left; }
+.aviso-amarelo { background-color: #fff3bf; border-left-color: #f2c200; color: #5c4400; }
+.aviso-laranja { background-color: #ffe3c7; border-left-color: #e8590c; color: #6b2c00; }
+.aviso-vermelho { background-color: #ffe0e0; border-left-color: #c92a2a; color: #7a1313; }
+.aviso-ipma a { color: inherit; text-decoration: underline; }
+
+/* Forca do vento nas ondas hora a hora */
+.vento-fraco { color: var(--bom-texto); font-weight: bold; }
+.vento-forte { color: #a61e1e; font-weight: bold; }
+
+/* Escolha do dia nas melhores praias: desliza para o lado quando nao cabe */
+.escolher-dia { margin: 0 -16px; padding: 0 16px 12px 16px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.escolher-dia::-webkit-scrollbar { display: none; }
+.escolher-dia .button-group { display: inline-flex; width: auto; }
+.escolher-dia .button-group-item { flex: 0 0 auto; white-space: nowrap; padding-left: 14px; padding-right: 14px; }
+
+/* Coracao nos cartoes da lista de resultados */
+.cartao-coracao { position: absolute; top: 0; right: 0; z-index: 2; min-width: 48px; min-height: 48px; display: flex; align-items: center; justify-content: center; }
+
+/* As horas ocupam a largura toda do cartao, ate as margens */
+.lista-horas.OSFillParent { width: calc(100% + 32px); max-width: none; }
+
+
+/* Mostra onde esta quem usa o teclado. Nos toques nao aparece */
+a:focus-visible, button:focus-visible, .list-item:focus-visible, .checkbox:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.list-item:focus-visible { outline-offset: -3px; }

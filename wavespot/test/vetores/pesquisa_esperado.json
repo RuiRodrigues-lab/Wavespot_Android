@@ -1,0 +1,924 @@
+{
+ "totalPraias": 1258,
+ "porConfirmar": 24,
+ "tranquilas": [
+  380,
+  388,
+  427,
+  430,
+  431,
+  450,
+  451,
+  455,
+  458,
+  468,
+  470,
+  476,
+  479,
+  481,
+  483,
+  490,
+  491,
+  492,
+  493,
+  503,
+  506,
+  507,
+  524,
+  527,
+  528,
+  533,
+  534,
+  545,
+  546,
+  551,
+  552,
+  555,
+  557,
+  559,
+  562,
+  563,
+  570,
+  581,
+  583,
+  587,
+  588,
+  590,
+  591,
+  592,
+  594,
+  595,
+  600,
+  604,
+  605,
+  607,
+  611,
+  615,
+  620,
+  624,
+  629,
+  634,
+  636,
+  638,
+  641,
+  642,
+  647,
+  648,
+  651,
+  655,
+  665,
+  666,
+  668,
+  673,
+  682,
+  695,
+  697,
+  702,
+  704,
+  710,
+  712,
+  716,
+  718,
+  728,
+  729,
+  737,
+  750,
+  752,
+  756,
+  763,
+  765,
+  775,
+  778,
+  779,
+  800,
+  805,
+  808,
+  821,
+  830,
+  833,
+  835,
+  836,
+  842,
+  847,
+  861,
+  863,
+  864,
+  881,
+  907,
+  924,
+  926,
+  931,
+  935,
+  938,
+  972,
+  983,
+  1024,
+  1040,
+  1048,
+  1049,
+  1064
+ ],
+ "pesquisas": {
+  "peniche_10": {
+   "raioKm": 10,
+   "centro": {
+    "latitude": 39.3558,
+    "longitude": -9.3811
+   },
+   "total": 30,
+   "mar": 30,
+   "fluviais": 0,
+   "aguaExcelente": 9,
+   "aguaBoaOuExcelente": 10,
+   "tranquilas": 2,
+   "primeiras5_distancia": [
+    {
+     "id": 311,
+     "nome": "Praia do Portinho da Areia Sul",
+     "km": 0.704
+    },
+    {
+     "id": 689,
+     "nome": "Praia do Carreiro de Joanes",
+     "km": 1.177
+    },
+    {
+     "id": 240,
+     "nome": "Praia da Gambôa",
+     "km": 1.209
+    },
+    {
+     "id": 104,
+     "nome": "Praia de Peniche de Cima",
+     "km": 1.28
+    },
+    {
+     "id": 339,
+     "nome": "Praia do Molhe Leste",
+     "km": 1.382
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 104,
+     "nome": "Praia de Peniche de Cima",
+     "km": 1.28
+    },
+    {
+     "id": 132,
+     "nome": "Praia da Consolação",
+     "km": 3.673
+    },
+    {
+     "id": 162,
+     "nome": "Praia dos Supertubos",
+     "km": 2.017
+    },
+    {
+     "id": 223,
+     "nome": "Praia do Portinho da Areia do Norte",
+     "km": 1.458
+    },
+    {
+     "id": 240,
+     "nome": "Praia da Gambôa",
+     "km": 1.209
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 995,
+     "nome": "Praia dos Barcos",
+     "km": 4.245
+    },
+    {
+     "id": 162,
+     "nome": "Praia dos Supertubos",
+     "km": 2.017
+    },
+    {
+     "id": 493,
+     "nome": "Praia Baleal - Sul",
+     "km": 3.435
+    },
+    {
+     "id": 759,
+     "nome": "Praia Lagide",
+     "km": 4.432
+    },
+    {
+     "id": 955,
+     "nome": "Praia das Pedras Muitas",
+     "km": 5.266
+    }
+   ]
+  },
+  "peniche_40": {
+   "raioKm": 40,
+   "centro": {
+    "latitude": 39.3558,
+    "longitude": -9.3811
+   },
+   "total": 77,
+   "mar": 77,
+   "fluviais": 0,
+   "aguaExcelente": 35,
+   "aguaBoaOuExcelente": 36,
+   "tranquilas": 8,
+   "primeiras5_distancia": [
+    {
+     "id": 311,
+     "nome": "Praia do Portinho da Areia Sul",
+     "km": 0.704
+    },
+    {
+     "id": 689,
+     "nome": "Praia do Carreiro de Joanes",
+     "km": 1.177
+    },
+    {
+     "id": 240,
+     "nome": "Praia da Gambôa",
+     "km": 1.209
+    },
+    {
+     "id": 104,
+     "nome": "Praia de Peniche de Cima",
+     "km": 1.28
+    },
+    {
+     "id": 339,
+     "nome": "Praia do Molhe Leste",
+     "km": 1.382
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 1,
+     "nome": "Praia de São Martinho do Porto",
+     "km": 27.376
+    },
+    {
+     "id": 23,
+     "nome": "Praia da Foz do Arelho",
+     "km": 15.43
+    },
+    {
+     "id": 101,
+     "nome": "Praia de Santa Cruz",
+     "km": 24.711
+    },
+    {
+     "id": 104,
+     "nome": "Praia de Peniche de Cima",
+     "km": 1.28
+    },
+    {
+     "id": 132,
+     "nome": "Praia da Consolação",
+     "km": 3.673
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 995,
+     "nome": "Praia dos Barcos",
+     "km": 4.245
+    },
+    {
+     "id": 1032,
+     "nome": "Praia do Barroco da Adega",
+     "km": 11.369
+    },
+    {
+     "id": 454,
+     "nome": "Praia das Conchas",
+     "km": 18.826
+    },
+    {
+     "id": 938,
+     "nome": "Praia da Vila Nazaré",
+     "km": 38.24
+    },
+    {
+     "id": 162,
+     "nome": "Praia dos Supertubos",
+     "km": 2.017
+    }
+   ]
+  },
+  "peniche_80": {
+   "raioKm": 80,
+   "centro": {
+    "latitude": 39.3558,
+    "longitude": -9.3811
+   },
+   "total": 177,
+   "mar": 163,
+   "fluviais": 14,
+   "aguaExcelente": 62,
+   "aguaBoaOuExcelente": 70,
+   "tranquilas": 14,
+   "primeiras5_distancia": [
+    {
+     "id": 311,
+     "nome": "Praia do Portinho da Areia Sul",
+     "km": 0.704
+    },
+    {
+     "id": 689,
+     "nome": "Praia do Carreiro de Joanes",
+     "km": 1.177
+    },
+    {
+     "id": 240,
+     "nome": "Praia da Gambôa",
+     "km": 1.209
+    },
+    {
+     "id": 104,
+     "nome": "Praia de Peniche de Cima",
+     "km": 1.28
+    },
+    {
+     "id": 339,
+     "nome": "Praia do Molhe Leste",
+     "km": 1.382
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 1,
+     "nome": "Praia de São Martinho do Porto",
+     "km": 27.376
+    },
+    {
+     "id": 15,
+     "nome": "Praia das Azenhas do Mar",
+     "km": 57.822
+    },
+    {
+     "id": 20,
+     "nome": "Praia de Paredes da Vitória",
+     "km": 48.077
+    },
+    {
+     "id": 23,
+     "nome": "Praia da Foz do Arelho",
+     "km": 15.43
+    },
+    {
+     "id": 27,
+     "nome": "Praia das Maçãs",
+     "km": 59.598
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 1038,
+     "nome": "Praia do Penedo Mouro",
+     "km": 40.854
+    },
+    {
+     "id": 995,
+     "nome": "Praia dos Barcos",
+     "km": 4.245
+    },
+    {
+     "id": 1032,
+     "nome": "Praia do Barroco da Adega",
+     "km": 11.369
+    },
+    {
+     "id": 454,
+     "nome": "Praia das Conchas",
+     "km": 18.826
+    },
+    {
+     "id": 938,
+     "nome": "Praia da Vila Nazaré",
+     "km": 38.24
+    }
+   ]
+  },
+  "albufeira_10": {
+   "raioKm": 10,
+   "centro": {
+    "latitude": 37.0891,
+    "longitude": -8.2479
+   },
+   "total": 44,
+   "mar": 44,
+   "fluviais": 0,
+   "aguaExcelente": 26,
+   "aguaBoaOuExcelente": 27,
+   "tranquilas": 5,
+   "primeiras5_distancia": [
+    {
+     "id": 281,
+     "nome": "Praia dos Pescadores",
+     "km": 0.304
+    },
+    {
+     "id": 668,
+     "nome": "Praia do Inatel",
+     "km": 0.525
+    },
+    {
+     "id": 430,
+     "nome": "Praia do Peneco",
+     "km": 0.556
+    },
+    {
+     "id": 432,
+     "nome": "Praia de Albufeira",
+     "km": 0.843
+    },
+    {
+     "id": 62,
+     "nome": "Praia do Forte de São João",
+     "km": 1.006
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 2,
+     "nome": "Praia da Falésia",
+     "km": 7.748
+    },
+    {
+     "id": 38,
+     "nome": "Praia da Oura",
+     "km": 1.936
+    },
+    {
+     "id": 54,
+     "nome": "Praia de Santa Eulália",
+     "km": 2.905
+    },
+    {
+     "id": 60,
+     "nome": "Praia Olhos de Água",
+     "km": 4.857
+    },
+    {
+     "id": 61,
+     "nome": "Praia dos Salgados",
+     "km": 8.729
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 701,
+     "nome": "Praia dos Paradinha",
+     "km": 3.375
+    },
+    {
+     "id": 951,
+     "nome": "Praia dos Olheiros",
+     "km": 5.294
+    },
+    {
+     "id": 959,
+     "nome": "Praia dos Bés",
+     "km": 5.745
+    },
+    {
+     "id": 272,
+     "nome": "Praia dos Arrifes",
+     "km": 2.937
+    },
+    {
+     "id": 431,
+     "nome": "Praia de São Rafael",
+     "km": 3.252
+    }
+   ]
+  },
+  "albufeira_40": {
+   "raioKm": 40,
+   "centro": {
+    "latitude": 37.0891,
+    "longitude": -8.2479
+   },
+   "total": 149,
+   "mar": 139,
+   "fluviais": 10,
+   "aguaExcelente": 58,
+   "aguaBoaOuExcelente": 62,
+   "tranquilas": 10,
+   "primeiras5_distancia": [
+    {
+     "id": 281,
+     "nome": "Praia dos Pescadores",
+     "km": 0.304
+    },
+    {
+     "id": 668,
+     "nome": "Praia do Inatel",
+     "km": 0.525
+    },
+    {
+     "id": 430,
+     "nome": "Praia do Peneco",
+     "km": 0.556
+    },
+    {
+     "id": 432,
+     "nome": "Praia de Albufeira",
+     "km": 0.843
+    },
+    {
+     "id": 62,
+     "nome": "Praia do Forte de São João",
+     "km": 1.006
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 2,
+     "nome": "Praia da Falésia",
+     "km": 7.748
+    },
+    {
+     "id": 5,
+     "nome": "Praia da Marinha",
+     "km": 14.374
+    },
+    {
+     "id": 9,
+     "nome": "Praia da Rocha",
+     "km": 25.194
+    },
+    {
+     "id": 10,
+     "nome": "Praia do Camilo",
+     "km": 36.591
+    },
+    {
+     "id": 12,
+     "nome": "Praia dos Três Irmãos",
+     "km": 29.123
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 701,
+     "nome": "Praia dos Paradinha",
+     "km": 3.375
+    },
+    {
+     "id": 951,
+     "nome": "Praia dos Olheiros",
+     "km": 5.294
+    },
+    {
+     "id": 959,
+     "nome": "Praia dos Bés",
+     "km": 5.745
+    },
+    {
+     "id": 934,
+     "nome": "Praia dos Tremoços Oeste",
+     "km": 11.366
+    },
+    {
+     "id": 692,
+     "nome": "Praia do Pau",
+     "km": 14.134
+    }
+   ]
+  },
+  "albufeira_80": {
+   "raioKm": 80,
+   "centro": {
+    "latitude": 37.0891,
+    "longitude": -8.2479
+   },
+   "total": 256,
+   "mar": 234,
+   "fluviais": 22,
+   "aguaExcelente": 100,
+   "aguaBoaOuExcelente": 106,
+   "tranquilas": 14,
+   "primeiras5_distancia": [
+    {
+     "id": 281,
+     "nome": "Praia dos Pescadores",
+     "km": 0.304
+    },
+    {
+     "id": 668,
+     "nome": "Praia do Inatel",
+     "km": 0.525
+    },
+    {
+     "id": 430,
+     "nome": "Praia do Peneco",
+     "km": 0.556
+    },
+    {
+     "id": 432,
+     "nome": "Praia de Albufeira",
+     "km": 0.843
+    },
+    {
+     "id": 62,
+     "nome": "Praia do Forte de São João",
+     "km": 1.006
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 2,
+     "nome": "Praia da Falésia",
+     "km": 7.748
+    },
+    {
+     "id": 5,
+     "nome": "Praia da Marinha",
+     "km": 14.374
+    },
+    {
+     "id": 9,
+     "nome": "Praia da Rocha",
+     "km": 25.194
+    },
+    {
+     "id": 10,
+     "nome": "Praia do Camilo",
+     "km": 36.591
+    },
+    {
+     "id": 11,
+     "nome": "Praia da Ilha de Tavira",
+     "km": 54.636
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 982,
+     "nome": "Praia da Pedra da Bica",
+     "km": 68.014
+    },
+    {
+     "id": 701,
+     "nome": "Praia dos Paradinha",
+     "km": 3.375
+    },
+    {
+     "id": 951,
+     "nome": "Praia dos Olheiros",
+     "km": 5.294
+    },
+    {
+     "id": 959,
+     "nome": "Praia dos Bés",
+     "km": 5.745
+    },
+    {
+     "id": 934,
+     "nome": "Praia dos Tremoços Oeste",
+     "km": 11.366
+    }
+   ]
+  },
+  "coimbra_10": {
+   "raioKm": 10,
+   "centro": {
+    "latitude": 40.2033,
+    "longitude": -8.4103
+   },
+   "total": 2,
+   "mar": 0,
+   "fluviais": 2,
+   "aguaExcelente": 2,
+   "aguaBoaOuExcelente": 2,
+   "tranquilas": 1,
+   "primeiras5_distancia": [
+    {
+     "id": 386,
+     "nome": "Praia Fluvial do Rebolim",
+     "km": 2.695
+    },
+    {
+     "id": 763,
+     "nome": "Praia fluvial de Palheiros e Zorro",
+     "km": 3.743
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 386,
+     "nome": "Praia Fluvial do Rebolim",
+     "km": 2.695
+    },
+    {
+     "id": 763,
+     "nome": "Praia fluvial de Palheiros e Zorro",
+     "km": 3.743
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 763,
+     "nome": "Praia fluvial de Palheiros e Zorro",
+     "km": 3.743
+    },
+    {
+     "id": 386,
+     "nome": "Praia Fluvial do Rebolim",
+     "km": 2.695
+    }
+   ]
+  },
+  "coimbra_40": {
+   "raioKm": 40,
+   "centro": {
+    "latitude": 40.2033,
+    "longitude": -8.4103
+   },
+   "total": 51,
+   "mar": 1,
+   "fluviais": 50,
+   "aguaExcelente": 17,
+   "aguaBoaOuExcelente": 30,
+   "tranquilas": 8,
+   "primeiras5_distancia": [
+    {
+     "id": 386,
+     "nome": "Praia Fluvial do Rebolim",
+     "km": 2.695
+    },
+    {
+     "id": 763,
+     "nome": "Praia fluvial de Palheiros e Zorro",
+     "km": 3.743
+    },
+    {
+     "id": 1198,
+     "nome": "Praia fluvial do cubo",
+     "km": 12.3
+    },
+    {
+     "id": 242,
+     "nome": "Piscina Natural de Ançã",
+     "km": 12.593
+    },
+    {
+     "id": 208,
+     "nome": "Praia do Reconquinho",
+     "km": 13.425
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 120,
+     "nome": "Praia Fluvial do Caneiro de Coja",
+     "km": 36.84
+    },
+    {
+     "id": 128,
+     "nome": "Praia Fluvial do Vimieiro",
+     "km": 20.204
+    },
+    {
+     "id": 139,
+     "nome": "Praia Fluvial dos Olhos da Fervença",
+     "km": 29.704
+    },
+    {
+     "id": 163,
+     "nome": "Praia Fluvial do Mosteiro",
+     "km": 35.599
+    },
+    {
+     "id": 192,
+     "nome": "Praia Fluvial da Senhora da Ribeira",
+     "km": 29.407
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 288,
+     "nome": "Praia Fluvial da Peneda",
+     "km": 26.518
+    },
+    {
+     "id": 609,
+     "nome": "Praia Fluvial Ponte Velha (Cabreira)",
+     "km": 30.693
+    },
+    {
+     "id": 648,
+     "nome": "Praia Fluvial da Ronqueira",
+     "km": 32.897
+    },
+    {
+     "id": 324,
+     "nome": "Praia fluvial das Fragas de São Simão",
+     "km": 33.003
+    },
+    {
+     "id": 823,
+     "nome": "Praia Fluvial Amiosinho",
+     "km": 33.03
+    }
+   ]
+  },
+  "coimbra_80": {
+   "raioKm": 80,
+   "centro": {
+    "latitude": 40.2033,
+    "longitude": -8.4103
+   },
+   "total": 222,
+   "mar": 62,
+   "fluviais": 160,
+   "aguaExcelente": 82,
+   "aguaBoaOuExcelente": 113,
+   "tranquilas": 34,
+   "primeiras5_distancia": [
+    {
+     "id": 386,
+     "nome": "Praia Fluvial do Rebolim",
+     "km": 2.695
+    },
+    {
+     "id": 763,
+     "nome": "Praia fluvial de Palheiros e Zorro",
+     "km": 3.743
+    },
+    {
+     "id": 1198,
+     "nome": "Praia fluvial do cubo",
+     "km": 12.3
+    },
+    {
+     "id": 242,
+     "nome": "Piscina Natural de Ançã",
+     "km": 12.593
+    },
+    {
+     "id": 208,
+     "nome": "Praia do Reconquinho",
+     "km": 13.425
+    }
+   ],
+   "primeiras5_beachscore": [
+    {
+     "id": 7,
+     "nome": "Praia da Costa Nova do Prado",
+     "km": 53.922
+    },
+    {
+     "id": 6,
+     "nome": "Praia da Costa Nova",
+     "km": 54.923
+    },
+    {
+     "id": 17,
+     "nome": "Praia do Furadouro",
+     "km": 78.51
+    },
+    {
+     "id": 20,
+     "nome": "Praia de Paredes da Vitória",
+     "km": 78.854
+    },
+    {
+     "id": 24,
+     "nome": "Praia do Paredão Barra (Praia Velha)",
+     "km": 56.856
+    }
+   ],
+   "primeiras5_avaliacao": [
+    {
+     "id": 544,
+     "nome": "Praia Fluvial Poço da Cesta",
+     "km": 40.902
+    },
+    {
+     "id": 846,
+     "nome": "Praia das Dunas de São Jacinto",
+     "km": 61
+    },
+    {
+     "id": 321,
+     "nome": "Cascata da Cabreia",
+     "km": 61.194
+    },
+    {
+     "id": 288,
+     "nome": "Praia Fluvial da Peneda",
+     "km": 26.518
+    },
+    {
+     "id": 609,
+     "nome": "Praia Fluvial Ponte Velha (Cabreira)",
+     "km": 30.693
+    }
+   ]
+  }
+ }
+}

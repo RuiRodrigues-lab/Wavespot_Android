@@ -1,0 +1,236 @@
+[
+ {
+  "caso": "Falésia, mar",
+  "lingua": "pt-PT",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 37.083398,
+  "longitude": -8.159139,
+  "mar": true,
+  "esperado": {
+   "Avisos": [
+    {
+     "Nivel": "vermelho",
+     "Titulo": "Aviso vermelho: trovoada",
+     "Quando": "De terça, 29/12, às 21:00, até quarta, 30/12, às 03:00",
+     "Texto": ""
+    },
+    {
+     "Nivel": "laranja",
+     "Titulo": "Aviso laranja: agitação marítima",
+     "Quando": "Em vigor até amanhã, às 06:00",
+     "Texto": "Ondas de oeste com 5 a 6 metros."
+    },
+    {
+     "Nivel": "amarelo",
+     "Titulo": "Aviso amarelo: vento",
+     "Quando": "Amanhã, das 12:00 às 21:00",
+     "Texto": ""
+    }
+   ],
+   "Resumo": "3 avisos",
+   "Zona": "distrito de Faro"
+  }
+ },
+ {
+  "caso": "Falésia, mar",
+  "lingua": "en-GB",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 37.083398,
+  "longitude": -8.159139,
+  "mar": true,
+  "esperado": {
+   "Avisos": [
+    {
+     "Nivel": "vermelho",
+     "Titulo": "Red warning: thunderstorms",
+     "Quando": "From Tuesday 29/12 at 21:00 until Wednesday 30/12 at 03:00",
+     "Texto": ""
+    },
+    {
+     "Nivel": "laranja",
+     "Titulo": "Orange warning: rough sea",
+     "Quando": "In force until tomorrow at 06:00",
+     "Texto": "IPMA text, in Portuguese: Ondas de oeste com 5 a 6 metros."
+    },
+    {
+     "Nivel": "amarelo",
+     "Titulo": "Yellow warning: wind",
+     "Quando": "Tomorrow, 12:00 to 21:00",
+     "Texto": ""
+    }
+   ],
+   "Resumo": "3 warnings",
+   "Zona": "Faro district"
+  }
+ },
+ {
+  "caso": "Falésia, mar",
+  "lingua": "es-ES",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 37.083398,
+  "longitude": -8.159139,
+  "mar": true,
+  "esperado": {
+   "Avisos": [
+    {
+     "Nivel": "vermelho",
+     "Titulo": "Aviso rojo: tormentas",
+     "Quando": "Desde el martes 29/12 a las 21:00 hasta el miércoles 30/12 a las 03:00",
+     "Texto": ""
+    },
+    {
+     "Nivel": "laranja",
+     "Titulo": "Aviso naranja: oleaje",
+     "Quando": "En vigor hasta mañana a las 06:00",
+     "Texto": "Texto del IPMA, en portugués: Ondas de oeste com 5 a 6 metros."
+    },
+    {
+     "Nivel": "amarelo",
+     "Titulo": "Aviso amarillo: viento",
+     "Quando": "Mañana, de 12:00 a 21:00",
+     "Texto": ""
+    }
+   ],
+   "Resumo": "3 avisos",
+   "Zona": "distrito de Faro"
+  }
+ },
+ {
+  "caso": "Piódão, fluvial: sem agitação marítima",
+  "lingua": "pt-PT",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 40.229537,
+  "longitude": -7.826276,
+  "mar": false,
+  "esperado": {
+   "Avisos": [
+    {
+     "Nivel": "amarelo",
+     "Titulo": "Aviso amarelo: precipitação",
+     "Quando": "Em vigor até hoje, às 18:00",
+     "Texto": "Chuva persistente."
+    }
+   ],
+   "Resumo": "1 aviso",
+   "Zona": "distrito de Coimbra"
+  }
+ },
+ {
+  "caso": "Piódão, fluvial: sem agitação marítima",
+  "lingua": "en-GB",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 40.229537,
+  "longitude": -7.826276,
+  "mar": false,
+  "esperado": {
+   "Avisos": [
+    {
+     "Nivel": "amarelo",
+     "Titulo": "Yellow warning: rain",
+     "Quando": "In force until today at 18:00",
+     "Texto": "IPMA text, in Portuguese: Chuva persistente."
+    }
+   ],
+   "Resumo": "1 warning",
+   "Zona": "Coimbra district"
+  }
+ },
+ {
+  "caso": "Piódão, fluvial: sem agitação marítima",
+  "lingua": "es-ES",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 40.229537,
+  "longitude": -7.826276,
+  "mar": false,
+  "esperado": {
+   "Avisos": [
+    {
+     "Nivel": "amarelo",
+     "Titulo": "Aviso amarillo: lluvia",
+     "Quando": "En vigor hasta hoy a las 18:00",
+     "Texto": "Texto del IPMA, en portugués: Chuva persistente."
+    }
+   ],
+   "Resumo": "1 aviso",
+   "Zona": "distrito de Coimbra"
+  }
+ },
+ {
+  "caso": "Sem internet",
+  "lingua": "pt-PT",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 37.083398,
+  "longitude": -8.159139,
+  "mar": true,
+  "esperado": {
+   "Avisos": [],
+   "Resumo": "Não foi possível ver",
+   "Zona": "distrito de Faro"
+  }
+ },
+ {
+  "caso": "Sem internet",
+  "lingua": "en-GB",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 37.083398,
+  "longitude": -8.159139,
+  "mar": true,
+  "esperado": {
+   "Avisos": [],
+   "Resumo": "Could not be checked",
+   "Zona": "Faro district"
+  }
+ },
+ {
+  "caso": "Sem internet",
+  "lingua": "es-ES",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 37.083398,
+  "longitude": -8.159139,
+  "mar": true,
+  "esperado": {
+   "Avisos": [],
+   "Resumo": "No se han podido consultar",
+   "Zona": "distrito de Faro"
+  }
+ },
+ {
+  "caso": "Fora do continente",
+  "lingua": "pt-PT",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 32.65,
+  "longitude": -16.9,
+  "mar": true,
+  "esperado": {
+   "Avisos": [],
+   "Resumo": "",
+   "Zona": ""
+  }
+ },
+ {
+  "caso": "Fora do continente",
+  "lingua": "en-GB",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 32.65,
+  "longitude": -16.9,
+  "mar": true,
+  "esperado": {
+   "Avisos": [],
+   "Resumo": "",
+   "Zona": ""
+  }
+ },
+ {
+  "caso": "Fora do continente",
+  "lingua": "es-ES",
+  "agora": "2026-12-27T12:00:00Z",
+  "latitude": 32.65,
+  "longitude": -16.9,
+  "mar": true,
+  "esperado": {
+   "Avisos": [],
+   "Resumo": "",
+   "Zona": ""
+  }
+ }
+]

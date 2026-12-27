@@ -1,0 +1,58 @@
+[
+ {
+  "text": "",
+  "awarenessTypeName": "Precipitação",
+  "idAreaAviso": "FAR",
+  "startTime": "2026-12-27T00:00:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-29T00:00:00"
+ },
+ {
+  "text": "Ondas de oeste com 5 a 6 metros.",
+  "awarenessTypeName": "Agitação Marítima",
+  "idAreaAviso": "FAR",
+  "startTime": "2026-12-27T09:00:00",
+  "awarenessLevelID": "orange",
+  "endTime": "2026-12-28T06:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Vento",
+  "idAreaAviso": "FAR",
+  "startTime": "2026-12-28T12:00:00",
+  "awarenessLevelID": "yellow",
+  "endTime": "2026-12-28T21:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Trovoada",
+  "idAreaAviso": "FAR",
+  "startTime": "2026-12-29T21:00:00",
+  "awarenessLevelID": "red",
+  "endTime": "2026-12-30T03:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Neve",
+  "idAreaAviso": "FAR",
+  "startTime": "2026-12-25T00:00:00",
+  "awarenessLevelID": "yellow",
+  "endTime": "2026-12-26T00:00:00"
+ },
+ {
+  "text": "Chuva persistente.",
+  "awarenessTypeName": "Precipitação",
+  "idAreaAviso": "CBR",
+  "startTime": "2026-12-27T10:00:00",
+  "awarenessLevelID": "yellow",
+  "endTime": "2026-12-27T18:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Agitação Marítima",
+  "idAreaAviso": "CBR",
+  "startTime": "2026-12-27T10:00:00",
+  "awarenessLevelID": "red",
+  "endTime": "2026-12-27T18:00:00"
+ }
+]

@@ -1,0 +1,1302 @@
+[
+ {
+  "pt": "Não foi possível remover a praia dos favoritos",
+  "en": "The beach could not be removed from favourites",
+  "es": "No se ha podido quitar la playa de favoritos"
+ },
+ {
+  "pt": "Não foi possível partilhar as favoritas",
+  "en": "Your favourites could not be shared",
+  "es": "No se han podido compartir las favoritas"
+ },
+ {
+  "pt": "Não foi possível saber onde está. Verifique se a localização está ligada.",
+  "en": "Your location could not be found. Check that location is turned on.",
+  "es": "No se ha podido saber dónde está. Compruebe que la ubicación esté activada."
+ },
+ {
+  "pt": "Visita removida",
+  "en": "Visit removed",
+  "es": "Visita eliminada"
+ },
+ {
+  "pt": "Link da praia copiado",
+  "en": "Beach link copied",
+  "es": "Enlace de la playa copiado"
+ },
+ {
+  "pt": "Não foi possível partilhar a praia",
+  "en": "The beach could not be shared",
+  "es": "No se ha podido compartir la playa"
+ },
+ {
+  "pt": "Praia adicionada aos favoritos",
+  "en": "Beach added to favourites",
+  "es": "Playa añadida a favoritos"
+ },
+ {
+  "pt": "Praia removida dos favoritos",
+  "en": "Beach removed from favourites",
+  "es": "Playa quitada de favoritos"
+ },
+ {
+  "pt": "Visita guardada",
+  "en": "Visit saved",
+  "es": "Visita guardada"
+ },
+ {
+  "pt": "Escolha a data da visita. Não pode ser no futuro.",
+  "en": "Choose the date of your visit. It cannot be in the future.",
+  "es": "Elija la fecha de la visita. No puede ser futura."
+ },
+ {
+  "pt": "Ainda não há praias no telefone. Ligue-se à internet e toque em Sincronizar Praias.",
+  "en": "There are no beaches on the phone yet. Connect to the internet and tap Sync beaches.",
+  "es": "Todavía no hay playas en el teléfono. Conéctese a internet y toque Sincronizar playas."
+ },
+ {
+  "pt": "Não foi possível saber onde está. Ligue a localização do telefone e autorize a app a usá-la, ou procure noutra localidade.",
+  "en": "Your location could not be found. Turn on location on your phone and allow the app to use it, or search somewhere else.",
+  "es": "No se ha podido saber dónde está. Active la ubicación del teléfono y autorice a la aplicación a usarla, o busque en otra localidad."
+ },
+ {
+  "pt": "Sem GPS. Pode procurar noutra localidade.",
+  "en": "No GPS. You can search somewhere else.",
+  "es": "Sin GPS. Puede buscar en otra localidad."
+ },
+ {
+  "pt": "Autorize o navegador a usar o GPS, ou procure noutra localidade.",
+  "en": "Allow the browser to use GPS, or search somewhere else.",
+  "es": "Autorice al navegador a usar el GPS, o busque en otra localidad."
+ },
+ {
+  "pt": "Lista de praias e última posição apagadas. As favoritas e as visitadas continuam guardadas.",
+  "en": "List of beaches and last location deleted. Your favourite and visited beaches are still saved.",
+  "es": "Lista de playas y última ubicación borradas. Las favoritas y las visitadas siguen guardadas."
+ },
+ {
+  "pt": "Sem ligação à internet. A lista não foi apagada, porque agora não a conseguia voltar a descarregar.",
+  "en": "No internet connection. The list was not deleted, because you could not download it again right now.",
+  "es": "Sin conexión a internet. La lista no se ha borrado, porque ahora no podría volver a descargarla."
+ },
+ {
+  "pt": "Sem ligação à internet. Ligue-se à rede para atualizar as praias.",
+  "en": "No internet connection. Connect to update the beaches.",
+  "es": "Sin conexión a internet. Conéctese a la red para actualizar las playas."
+ },
+ {
+  "pt": "Não foi possível atualizar as praias. Os dados guardados foram mantidos.",
+  "en": "The beaches could not be updated. The saved data was kept.",
+  "es": "No se han podido actualizar las playas. Se han conservado los datos guardados."
+ },
+ {
+  "pt": "As minhas praias",
+  "en": "My beaches",
+  "es": "Mis playas"
+ },
+ {
+  "pt": "Detalhe da praia",
+  "en": "Beach details",
+  "es": "Detalle de la playa"
+ },
+ {
+  "pt": "Escreva o nome de uma cidade, vila ou aldeia.",
+  "en": "Type the name of a city, town or village.",
+  "es": "Escriba el nombre de una ciudad, un pueblo o una aldea."
+ },
+ {
+  "pt": "Pesquisar Praias",
+  "en": "Search beaches",
+  "es": "Buscar playas"
+ },
+ {
+  "pt": "Informação",
+  "en": "Information",
+  "es": "Información"
+ },
+ {
+  "pt": "Skip to Content (Press Enter)",
+  "en": "Skip to Content (Press Enter)",
+  "es": "Saltar al contenido (pulse Intro)"
+ },
+ {
+  "pt": "Saltar para o conteúdo (carregue em Enter)",
+  "en": "Skip to content (press Enter)",
+  "es": "Saltar al contenido (pulse Intro)"
+ },
+ {
+  "pt": "Lista de praias recebida",
+  "en": "List of beaches received",
+  "es": "Lista de playas recibida"
+ },
+ {
+  "pt": "Ir para a pesquisa",
+  "en": "Go to search",
+  "es": "Ir a la búsqueda"
+ },
+ {
+  "pt": "Voltar",
+  "en": "Back",
+  "es": "Volver"
+ },
+ {
+  "pt": "Língua",
+  "en": "Language",
+  "es": "Idioma"
+ },
+ {
+  "pt": "Ainda não adicionou nenhuma praia aos favoritos",
+  "en": "You have not added any beaches to your favourites yet",
+  "es": "Todavía no ha añadido ninguna playa a favoritos"
+ },
+ {
+  "pt": "Neste telefone",
+  "en": "On this phone",
+  "es": "En este teléfono"
+ },
+ {
+  "pt": "Praias guardadas",
+  "en": "Saved beaches",
+  "es": "Playas guardadas"
+ },
+ {
+  "pt": "Última verificação",
+  "en": "Last checked",
+  "es": "Última comprobación"
+ },
+ {
+  "pt": "Favoritas",
+  "en": "Favourites",
+  "es": "Favoritas"
+ },
+ {
+  "pt": "Praias visitadas",
+  "en": "Visited beaches",
+  "es": "Playas visitadas"
+ },
+ {
+  "pt": "Fontes dos dados",
+  "en": "Data sources",
+  "es": "Fuentes de los datos"
+ },
+ {
+  "pt": "Praias, qualidade da água e BeachScore",
+  "en": "Beaches, water quality and BeachScore",
+  "es": "Playas, calidad del agua y BeachScore"
+ },
+ {
+  "pt": "Avaliações e votos",
+  "en": "Ratings and votes",
+  "es": "Valoraciones y votos"
+ },
+ {
+  "pt": "Tempo, ondas, marés e localidades",
+  "en": "Weather, waves, tides and places",
+  "es": "Tiempo, olas, mareas y localidades"
+ },
+ {
+  "pt": "Avisos meteorológicos",
+  "en": "Weather warnings",
+  "es": "Avisos meteorológicos"
+ },
+ {
+  "pt": "Mapa",
+  "en": "Map",
+  "es": "Mapa"
+ },
+ {
+  "pt": "O Open-Meteo recebe as coordenadas das praias e o nome da localidade que escrever. A sua posição não lhe é enviada.",
+  "en": "Open-Meteo receives the coordinates of the beaches and the name of the place you type. Your location is not sent to it.",
+  "es": "Open-Meteo recibe las coordenadas de las playas y el nombre de la localidad que escriba. Su ubicación no se le envía."
+ },
+ {
+  "pt": "Projecto de Geoanalítica",
+  "en": "Geoanalytics Project",
+  "es": "Proyecto de Geoanalítica"
+ },
+ {
+  "pt": "Aplicação Mobile de Apoio ao Turismo Balnear Sustentável baseada em Sistemas de Informação Geográfica",
+  "en": "Mobile App to Support Sustainable Beach Tourism, based on Geographic Information Systems",
+  "es": "Aplicación Móvil de Apoyo al Turismo de Playa Sostenible basada en Sistemas de Información Geográfica"
+ },
+ {
+  "pt": "Ano letivo",
+  "en": "Academic year",
+  "es": "Año académico"
+ },
+ {
+  "pt": "Docente",
+  "en": "Lecturer",
+  "es": "Docente"
+ },
+ {
+  "pt": "Discente",
+  "en": "Students",
+  "es": "Estudiantes"
+ },
+ {
+  "pt": "Fechar",
+  "en": "Close",
+  "es": "Cerrar"
+ },
+ {
+  "pt": "Procurar pelo nome da praia",
+  "en": "Search by beach name",
+  "es": "Buscar por el nombre de la playa"
+ },
+ {
+  "pt": "Apagar a lista de praias descarregada",
+  "en": "Delete the downloaded list of beaches",
+  "es": "Borrar la lista de playas descargada"
+ },
+ {
+  "pt": "Pesquisar",
+  "en": "Search",
+  "es": "Buscar"
+ },
+ {
+  "pt": "Favoritos",
+  "en": "Favourites",
+  "es": "Favoritos"
+ },
+ {
+  "pt": "Visitadas",
+  "en": "Visited",
+  "es": "Visitadas"
+ },
+ {
+  "pt": "Ainda não marcou nenhuma praia como visitada. Abra uma praia e toque em “Já visitei esta praia”.",
+  "en": "You have not marked any beaches as visited yet. Open a beach and tap “I have been to this beach”.",
+  "es": "Todavía no ha marcado ninguna playa como visitada. Abra una playa y toque “Ya he visitado esta playa”."
+ },
+ {
+  "pt": "Anular",
+  "en": "Undo",
+  "es": "Deshacer"
+ },
+ {
+  "pt": "Procurar praias",
+  "en": "Find beaches",
+  "es": "Buscar playas"
+ },
+ {
+  "pt": "Boa água, boa avaliação e poucos votos no Google",
+  "en": "Good water, good rating and few Google votes",
+  "es": "Buena agua, buena valoración y pocos votos en Google"
+ },
+ {
+  "pt": "Avaliações por confirmar",
+  "en": "Ratings to be confirmed",
+  "es": "Valoraciones por confirmar"
+ },
+ {
+  "pt": "Reset",
+  "en": "Reset",
+  "es": "Restablecer"
+ },
+ {
+  "pt": "Dados do projeto",
+  "en": "Project data",
+  "es": "Datos del proyecto"
+ },
+ {
+  "pt": "Limpar",
+  "en": "Clear",
+  "es": "Borrar"
+ },
+ {
+  "pt": "Sincronizar Praias",
+  "en": "Sync beaches",
+  "es": "Sincronizar playas"
+ },
+ {
+  "pt": "Partilhar as favoritas",
+  "en": "Share favourites",
+  "es": "Compartir las favoritas"
+ },
+ {
+  "pt": "Mostrar a distância a cada praia",
+  "en": "Show the distance to each beach",
+  "es": "Mostrar la distancia a cada playa"
+ },
+ {
+  "pt": "Atualizar praias",
+  "en": "Update beaches",
+  "es": "Actualizar playas"
+ },
+ {
+  "pt": "Para mover o mapa, use dois dedos.",
+  "en": "Use two fingers to move the map.",
+  "es": "Para mover el mapa, use dos dedos."
+ },
+ {
+  "pt": "A procurar a praia…",
+  "en": "Looking for the beach…",
+  "es": "Buscando la playa…"
+ },
+ {
+  "pt": "Perto de mim",
+  "en": "Near me",
+  "es": "Cerca de mí"
+ },
+ {
+  "pt": "Noutra localidade",
+  "en": "Somewhere else",
+  "es": "En otra localidad"
+ },
+ {
+  "pt": "Praia Oceano",
+  "en": "Ocean beach",
+  "es": "Playa de mar"
+ },
+ {
+  "pt": "Praia Fluvial",
+  "en": "River beach",
+  "es": "Playa fluvial"
+ },
+ {
+  "pt": "Água Excelente",
+  "en": "Excellent water",
+  "es": "Agua excelente"
+ },
+ {
+  "pt": "Água Boa",
+  "en": "Good water",
+  "es": "Agua buena"
+ },
+ {
+  "pt": "Mais tranquilas",
+  "en": "Quieter beaches",
+  "es": "Más tranquilas"
+ },
+ {
+  "pt": "Localizar Praias",
+  "en": "Find beaches",
+  "es": "Localizar playas"
+ },
+ {
+  "pt": "Nova pesquisa",
+  "en": "New search",
+  "es": "Nueva búsqueda"
+ },
+ {
+  "pt": " Praia   ",
+  "en": " Beach   ",
+  "es": " Playa   "
+ },
+ {
+  "pt": " Praia tranquila",
+  "en": " Quiet beach",
+  "es": " Playa tranquila"
+ },
+ {
+  "pt": "Avisos do IPMA",
+  "en": "IPMA warnings",
+  "es": "Avisos del IPMA"
+ },
+ {
+  "pt": "Já estão todas nos seus favoritos.",
+  "en": "They are all in your favourites already.",
+  "es": "Ya están todas en sus favoritos."
+ },
+ {
+  "pt": "Navegar até à praia",
+  "en": "Get directions",
+  "es": "Cómo llegar"
+ },
+ {
+  "pt": "Partilhar",
+  "en": "Share",
+  "es": "Compartir"
+ },
+ {
+  "pt": "Avaliação por confirmar: esta praia tem o mesmo código do Google que outra distante, e os valores podem ser da outra.",
+  "en": "Rating to be confirmed: this beach has the same Google code as another one far away, so the values may belong to the other beach.",
+  "es": "Valoración por confirmar: esta playa tiene el mismo código de Google que otra lejana, y los valores pueden ser de la otra."
+ },
+ {
+  "pt": "Qualidade da água",
+  "en": "Water quality",
+  "es": "Calidad del agua"
+ },
+ {
+  "pt": "Coordenadas",
+  "en": "Coordinates",
+  "es": "Coordenadas"
+ },
+ {
+  "pt": "Sem internet: o fundo do mapa pode não aparecer.",
+  "en": "No internet: the map background may not appear.",
+  "es": "Sin internet: es posible que no aparezca el fondo del mapa."
+ },
+ {
+  "pt": "Procurar",
+  "en": "Search",
+  "es": "Buscar"
+ },
+ {
+  "pt": "Lista",
+  "en": "List",
+  "es": "Lista"
+ },
+ {
+  "pt": "Ordenar por",
+  "en": "Sort by",
+  "es": "Ordenar por"
+ },
+ {
+  "pt": "Sem internet: o fundo do mapa pode não aparecer. As praias continuam marcadas.",
+  "en": "No internet: the map background may not appear. The beaches are still marked.",
+  "es": "Sin internet: es posible que no aparezca el fondo del mapa. Las playas siguen marcadas."
+ },
+ {
+  "pt": " Várias praias juntas",
+  "en": " Several beaches together",
+  "es": " Varias playas juntas"
+ },
+ {
+  "pt": "Remover",
+  "en": "Remove",
+  "es": "Eliminar"
+ },
+ {
+  "pt": "Navegar para Google Maps",
+  "en": "Open in Google Maps",
+  "es": "Abrir en Google Maps"
+ },
+ {
+  "pt": "Remover a visita a ",
+  "en": "Remove the visit to ",
+  "es": "Eliminar la visita a "
+ },
+ {
+  "pt": "Imagem ilustrativa de uma praia fluvial",
+  "en": "Illustrative image of a river beach",
+  "es": "Imagen ilustrativa de una playa fluvial"
+ },
+ {
+  "pt": "Imagem ilustrativa de uma praia de mar",
+  "en": "Illustrative image of an ocean beach",
+  "es": "Imagen ilustrativa de una playa de mar"
+ },
+ {
+  "pt": "Tempo hora a hora",
+  "en": "Hourly weather",
+  "es": "El tiempo hora a hora"
+ },
+ {
+  "pt": "Ondas hora a hora",
+  "en": "Hourly waves",
+  "es": "Olas hora a hora"
+ },
+ {
+  "pt": "Localidade onde procurar praias",
+  "en": "Place where you want to find beaches",
+  "es": "Localidad donde buscar playas"
+ },
+ {
+  "pt": "Tipo de praia",
+  "en": "Type of beach",
+  "es": "Tipo de playa"
+ },
+ {
+  "pt": "Distância máxima, em km",
+  "en": "Maximum distance, in km",
+  "es": "Distancia máxima, en km"
+ },
+ {
+  "pt": "Só praias tranquilas",
+  "en": "Quiet beaches only",
+  "es": "Solo playas tranquilas"
+ },
+ {
+  "pt": "Agora não",
+  "en": "Not now",
+  "es": "Ahora no"
+ },
+ {
+  "pt": "Praia tranquila",
+  "en": "Quiet beach",
+  "es": "Playa tranquila"
+ },
+ {
+  "pt": "Já visitada",
+  "en": "Already visited",
+  "es": "Ya visitada"
+ },
+ {
+  "pt": "Avaliação",
+  "en": "Rating",
+  "es": "Valoración"
+ },
+ {
+  "pt": "Votos no Google",
+  "en": "Google votes",
+  "es": "Votos en Google"
+ },
+ {
+  "pt": "Em cada hora: temperatura, vento, probabilidade de chuva e índice UV.",
+  "en": "For each hour: temperature, wind, chance of rain and UV index.",
+  "es": "En cada hora: temperatura, viento, probabilidad de lluvia e índice UV."
+ },
+ {
+  "pt": "Ondas para surf",
+  "en": "Waves for surfing",
+  "es": "Olas para surf"
+ },
+ {
+  "pt": "Em cada hora: altura das ondas, período, de onde vêm e força do vento. Valores ao largo, calculados por um modelo. Junto à praia podem ser diferentes.",
+  "en": "For each hour: wave height, period, where they come from and wind strength. Offshore values, calculated by a model. They may be different near the beach.",
+  "es": "En cada hora: altura de las olas, período, de dónde vienen y fuerza del viento. Valores mar adentro, calculados por un modelo. Cerca de la playa pueden ser diferentes."
+ },
+ {
+  "pt": "A minha visita",
+  "en": "My visit",
+  "es": "Mi visita"
+ },
+ {
+  "pt": "Praias perto desta",
+  "en": "Beaches near this one",
+  "es": "Playas cerca de esta"
+ },
+ {
+  "pt": "Qual destas localidades?",
+  "en": "Which of these places?",
+  "es": "¿Cuál de estas localidades?"
+ },
+ {
+  "pt": "Tirar os filtros",
+  "en": "Remove the filters",
+  "es": "Quitar los filtros"
+ },
+ {
+  "pt": "Distância",
+  "en": "Distance",
+  "es": "Distancia"
+ },
+ {
+  "pt": "já é favorita",
+  "en": "already a favourite",
+  "es": "ya es favorita"
+ },
+ {
+  "pt": "Tentar de novo",
+  "en": "Try again",
+  "es": "Intentar de nuevo"
+ },
+ {
+  "pt": "https://www.ipma.pt/pt/otempo/prev-sam/",
+  "en": "https://www.ipma.pt/en/otempo/prev-sam/",
+  "es": "https://www.ipma.pt/pt/otempo/prev-sam/"
+ },
+ {
+  "pt": "Agora",
+  "en": "Now",
+  "es": "Ahora"
+ },
+ {
+  "pt": "Mínima e máxima",
+  "en": "Low and high",
+  "es": "Mínima y máxima"
+ },
+ {
+  "pt": "Vento",
+  "en": "Wind",
+  "es": "Viento"
+ },
+ {
+  "pt": "Índice UV máximo",
+  "en": "Maximum UV index",
+  "es": "Índice UV máximo"
+ },
+ {
+  "pt": "Altura das ondas",
+  "en": "Wave height",
+  "es": "Altura de las olas"
+ },
+ {
+  "pt": "Água do mar",
+  "en": "Sea water",
+  "es": "Agua del mar"
+ },
+ {
+  "pt": "Próxima maré cheia",
+  "en": "Next high tide",
+  "es": "Próxima pleamar"
+ },
+ {
+  "pt": "Próxima maré vazia",
+  "en": "Next low tide",
+  "es": "Próxima bajamar"
+ },
+ {
+  "pt": "Marés aproximadas, calculadas por um modelo. Não servem para navegação.",
+  "en": "Approximate tides, calculated by a model. Not suitable for navigation.",
+  "es": "Mareas aproximadas, calculadas por un modelo. No sirven para la navegación."
+ },
+ {
+  "pt": "Dados do tempo: Open-Meteo.com",
+  "en": "Weather data: Open-Meteo.com",
+  "es": "Datos del tiempo: Open-Meteo.com"
+ },
+ {
+  "pt": "A ler o tempo…",
+  "en": "Loading the weather…",
+  "es": "Leyendo el tiempo…"
+ },
+ {
+  "pt": "Melhor hora para ir",
+  "en": "Best time to go",
+  "es": "Mejor hora para ir"
+ },
+ {
+  "pt": "As 3 horas com melhor temperatura, vento, chuva e índice UV",
+  "en": "The 3 hours with the best temperature, wind, rain and UV index",
+  "es": "Las 3 horas con mejor temperatura, viento, lluvia e índice UV"
+ },
+ {
+  "pt": "Próximos 7 dias",
+  "en": "Next 7 days",
+  "es": "Próximos 7 días"
+ },
+ {
+  "pt": "Temperatura, vento e índice UV máximos de cada dia",
+  "en": "Maximum temperature, wind and UV index for each day",
+  "es": "Temperatura, viento e índice UV máximos de cada día"
+ },
+ {
+  "pt": "Data",
+  "en": "Date",
+  "es": "Fecha"
+ },
+ {
+  "pt": "Nota (opcional)",
+  "en": "Note (optional)",
+  "es": "Nota (opcional)"
+ },
+ {
+  "pt": "Já visitei esta praia",
+  "en": "I have been to this beach",
+  "es": "Ya he visitado esta playa"
+ },
+ {
+  "pt": "Ainda não tem as praias guardadas no telefone.",
+  "en": "The beaches are not saved on your phone yet.",
+  "es": "Todavía no tiene las playas guardadas en el teléfono."
+ },
+ {
+  "pt": "Nenhuma praia com esse nome.",
+  "en": "No beaches with that name.",
+  "es": "Ninguna playa con ese nombre."
+ },
+ {
+  "pt": "Todas",
+  "en": "All",
+  "es": "Todas"
+ },
+ {
+  "pt": "Mar",
+  "en": "Ocean",
+  "es": "Mar"
+ },
+ {
+  "pt": "Fluvial",
+  "en": "River",
+  "es": "Fluvial"
+ },
+ {
+  "pt": "Boa ou melhor",
+  "en": "Good or better",
+  "es": "Buena o mejor"
+ },
+ {
+  "pt": "Excelente",
+  "en": "Excellent",
+  "es": "Excelente"
+ },
+ {
+  "pt": "Navegar",
+  "en": "Directions",
+  "es": "Cómo llegar"
+ },
+ {
+  "pt": "Ver detalhes",
+  "en": "View details",
+  "es": "Ver detalles"
+ },
+ {
+  "pt": "Nascer do sol",
+  "en": "Sunrise",
+  "es": "Salida del sol"
+ },
+ {
+  "pt": "Pôr do sol",
+  "en": "Sunset",
+  "es": "Puesta del sol"
+ },
+ {
+  "pt": "Não foi possível ler o tempo. Precisa de internet.",
+  "en": "The weather could not be loaded. You need an internet connection.",
+  "es": "No se ha podido leer el tiempo. Necesita conexión a internet."
+ },
+ {
+  "pt": "Cancelar",
+  "en": "Cancel",
+  "es": "Cancelar"
+ },
+ {
+  "pt": "Guardar",
+  "en": "Save",
+  "es": "Guardar"
+ },
+ {
+  "pt": "Remover visita",
+  "en": "Remove visit",
+  "es": "Eliminar visita"
+ },
+ {
+  "pt": "Editar",
+  "en": "Edit",
+  "es": "Editar"
+ },
+ {
+  "pt": "Hoje",
+  "en": "Today",
+  "es": "Hoy"
+ },
+ {
+  "pt": "Amanhã",
+  "en": "Tomorrow",
+  "es": "Mañana"
+ },
+ {
+  "pt": "Não foi possível ver o tempo. Precisa de internet.",
+  "en": "The weather could not be checked. You need an internet connection.",
+  "es": "No se ha podido consultar el tiempo. Necesita conexión a internet."
+ },
+ {
+  "pt": "A ver o tempo em cada praia…",
+  "en": "Checking the weather at each beach…",
+  "es": "Consultando el tiempo en cada playa…"
+ },
+ {
+  "pt": "Sincronizar praias",
+  "en": "Sync beaches",
+  "es": "Sincronizar playas"
+ },
+ {
+  "pt": "Loading",
+  "en": "Loading",
+  "es": "Cargando"
+ },
+ {
+  "pt": "Distância em km:",
+  "en": "Distance in km:",
+  "es": "Distancia en km:"
+ },
+ {
+  "pt": ",",
+  "en": ".",
+  "es": ","
+ },
+ {
+  "pt": " %",
+  "en": "%",
+  "es": " %"
+ },
+ {
+  "pt": "Não foi possível guardar a alteração. Tente de novo.",
+  "en": "The change could not be saved. Please try again.",
+  "es": "No se ha podido guardar el cambio. Inténtelo de nuevo."
+ },
+ {
+  "pt": "A app só tem praias de Portugal continental. Procure noutra localidade.",
+  "en": "The app only has beaches in mainland Portugal. Search somewhere else.",
+  "es": "La aplicación solo tiene playas de Portugal continental. Busque en otra localidad."
+ },
+ {
+  "pt": "Filtrar",
+  "en": "Filter",
+  "es": "Filtrar"
+ },
+ {
+  "pt": "Remover dos favoritos",
+  "en": "Remove from favourites",
+  "es": "Quitar de favoritos"
+ },
+ {
+  "pt": "Adicionar aos favoritos",
+  "en": "Add to favourites",
+  "es": "Añadir a favoritos"
+ },
+ {
+  "pt": "Remover dos favoritos: ",
+  "en": "Remove from favourites: ",
+  "es": "Quitar de favoritos: "
+ },
+ {
+  "pt": "Adicionar aos favoritos: ",
+  "en": "Add to favourites: ",
+  "es": "Añadir a favoritos: "
+ },
+ {
+  "pt": "Esta praia ainda não está neste telefone e não foi possível ir buscá-la. Verifique a internet e abra o link de novo.",
+  "en": "This beach is not on this phone yet and could not be downloaded. Check your internet connection and open the link again.",
+  "es": "Esta playa todavía no está en este teléfono y no se ha podido descargar. Compruebe la conexión a internet y abra el enlace de nuevo."
+ },
+ {
+  "pt": "Esta praia já não está na lista. Atualize as praias e pesquise de novo.",
+  "en": "This beach is no longer on the list. Update the beaches and search again.",
+  "es": "Esta playa ya no está en la lista. Actualice las playas y busque de nuevo."
+ },
+ {
+  "pt": "Praia fluvial",
+  "en": "River beach",
+  "es": "Playa fluvial"
+ },
+ {
+  "pt": "Praia de mar",
+  "en": "Ocean beach",
+  "es": "Playa de mar"
+ },
+ {
+  "pt": "Fonte: IPMA",
+  "en": "Source: IPMA",
+  "es": "Fuente: IPMA"
+ },
+ {
+  "pt": "Boa",
+  "en": "Good",
+  "es": "Buena"
+ },
+ {
+  "pt": "Aceitável",
+  "en": "Sufficient",
+  "es": "Suficiente"
+ },
+ {
+  "pt": "Má",
+  "en": "Poor",
+  "es": "Insuficiente"
+ },
+ {
+  "pt": "Não identificada",
+  "en": "Not classified",
+  "es": "Sin clasificar"
+ },
+ {
+  "pt": "sem dados",
+  "en": "no data",
+  "es": "sin datos"
+ },
+ {
+  "pt": "Água: ",
+  "en": "Water: ",
+  "es": "Agua: "
+ },
+ {
+  "pt": " · Água: ",
+  "en": " · Water: ",
+  "es": " · Agua: "
+ },
+ {
+  "pt": "Qualidade da água: ",
+  "en": "Water quality: ",
+  "es": "Calidad del agua: "
+ },
+ {
+  "pt": " · Distância",
+  "en": " · Distance",
+  "es": " · Distancia"
+ },
+ {
+  "pt": " a ",
+  "en": " to ",
+  "es": " a "
+ },
+ {
+  "pt": " · a ",
+  "en": " · ",
+  "es": " · a "
+ },
+ {
+  "pt": "a # km · ",
+  "en": "# km away · ",
+  "es": "a # km · "
+ },
+ {
+  "pt": "a # km · BeachScore ",
+  "en": "# km away · BeachScore ",
+  "es": "a # km · BeachScore "
+ },
+ {
+  "pt": "Tempo hoje",
+  "en": "Weather today",
+  "es": "El tiempo hoy"
+ },
+ {
+  "pt": "Tempo e mar hoje",
+  "en": "Weather and sea today",
+  "es": "El tiempo y el mar hoy"
+ },
+ {
+  "pt": "Hoje, ",
+  "en": "Today, ",
+  "es": "Hoy, "
+ },
+ {
+  "pt": "Amanhã, ",
+  "en": "Tomorrow, ",
+  "es": "Mañana, "
+ },
+ {
+  "pt": "Hoje · ",
+  "en": "Today · ",
+  "es": "Hoy · "
+ },
+ {
+  "pt": "Amanhã · ",
+  "en": "Tomorrow · ",
+  "es": "Mañana · "
+ },
+ {
+  "pt": "Agora: ",
+  "en": "Now: ",
+  "es": "Ahora: "
+ },
+ {
+  "pt": "fraco",
+  "en": "light",
+  "es": "flojo"
+ },
+ {
+  "pt": "moderado",
+  "en": "moderate",
+  "es": "moderado"
+ },
+ {
+  "pt": "forte",
+  "en": "strong",
+  "es": "fuerte"
+ },
+ {
+  "pt": "Estacionamento, bar, água fria…",
+  "en": "Parking, bar, cold water…",
+  "es": "Aparcamiento, bar, agua fría…"
+ },
+ {
+  "pt": "Remover esta visita e a nota?",
+  "en": "Remove this visit and its note?",
+  "es": "¿Eliminar esta visita y la nota?"
+ },
+ {
+  "pt": "Visitada em ",
+  "en": "Visited on ",
+  "es": "Visitada el "
+ },
+ {
+  "pt": " · visitada em ",
+  "en": " · visited on ",
+  "es": " · visitada el "
+ },
+ {
+  "pt": "Avaliação: ",
+  "en": "Rating: ",
+  "es": "Valoración: "
+ },
+ {
+  "pt": "Avaliação por confirmar",
+  "en": "Rating to be confirmed",
+  "es": "Valoración por confirmar"
+ },
+ {
+  "pt": "por confirmar",
+  "en": "to be confirmed",
+  "es": "por confirmar"
+ },
+ {
+  "pt": " voto",
+  "en": " vote",
+  "es": " voto"
+ },
+ {
+  "pt": " votos",
+  "en": " votes",
+  "es": " votos"
+ },
+ {
+  "pt": "Link copiado, com ",
+  "en": "Link copied, with ",
+  "es": "Enlace copiado, con "
+ },
+ {
+  "pt": "Esta praia já não está na lista. Atualize as praias em Informação.",
+  "en": "This beach is no longer on the list. Update the beaches in Information.",
+  "es": "Esta playa ya no está en la lista. Actualice las playas en Información."
+ },
+ {
+  "pt": "A lista de praias não está no telefone. Sincronize as praias em Informação.",
+  "en": "The list of beaches is not on the phone. Sync the beaches in Information.",
+  "es": "La lista de playas no está en el teléfono. Sincronice las playas en Información."
+ },
+ {
+  "pt": "1 praia adicionada aos favoritos",
+  "en": "1 beach added to favourites",
+  "es": "1 playa añadida a favoritos"
+ },
+ {
+  "pt": " praias adicionadas aos favoritos",
+  "en": " beaches added to favourites",
+  "es": " playas añadidas a favoritos"
+ },
+ {
+  "pt": "A ler a lista de praias que recebeu…",
+  "en": "Loading the list of beaches you received…",
+  "es": "Leyendo la lista de playas que ha recibido…"
+ },
+ {
+  "pt": "Recebeu uma lista com ",
+  "en": "You received a list with ",
+  "es": "Ha recibido una lista con "
+ },
+ {
+  "pt": "Não foi possível ler a lista que recebeu",
+  "en": "The list you received could not be read",
+  "es": "No se ha podido leer la lista que ha recibido"
+ },
+ {
+  "pt": "Outra praia do link já não existe na lista do WaveSpot.",
+  "en": "Another beach in the link is no longer on the WaveSpot list.",
+  "es": "Otra playa del enlace ya no está en la lista de WaveSpot."
+ },
+ {
+  "pt": "Outras ",
+  "en": "Another ",
+  "es": "Otras "
+ },
+ {
+  "pt": " praias do link já não existem na lista do WaveSpot.",
+  "en": " beaches in the link are no longer on the WaveSpot list.",
+  "es": " playas del enlace ya no están en la lista de WaveSpot."
+ },
+ {
+  "pt": "Adicionar ",
+  "en": "Add ",
+  "es": "Añadir "
+ },
+ {
+  "pt": " aos favoritos",
+  "en": " to favourites",
+  "es": " a favoritos"
+ },
+ {
+  "pt": "As praias ainda não estão neste telefone. Precisa de internet da primeira vez.",
+  "en": "The beaches are not on this phone yet. You need an internet connection the first time.",
+  "es": "Las playas todavía no están en este teléfono. La primera vez necesita conexión a internet."
+ },
+ {
+  "pt": "O link está incompleto. Peça a quem o enviou que o partilhe outra vez.",
+  "en": "The link is incomplete. Ask the person who sent it to share it again.",
+  "es": "El enlace está incompleto. Pida a quien se lo envió que lo comparta de nuevo."
+ },
+ {
+  "pt": " foi removida",
+  "en": " was removed",
+  "es": " se ha quitado"
+ },
+ {
+  "pt": "ainda não",
+  "en": "not yet",
+  "es": "todavía no"
+ },
+ {
+  "pt": "Isto apaga do telefone a sua última posição e a lista de praias descarregada, que só volta com internet. As favoritas e as visitadas ficam guardadas. Deseja continuar?",
+  "en": "This deletes your last location and the downloaded list of beaches from the phone. You need an internet connection to get the list back. Your favourite and visited beaches are kept. Do you want to continue?",
+  "es": "Esto borra del teléfono su última ubicación y la lista de playas descargada, que solo vuelve con internet. Las favoritas y las visitadas se conservan. ¿Desea continuar?"
+ },
+ {
+  "pt": "Praias atualizadas",
+  "en": "Beaches updated",
+  "es": "Playas actualizadas"
+ },
+ {
+  "pt": "As praias já estavam em dia",
+  "en": "The beaches were already up to date",
+  "es": "Las playas ya estaban al día"
+ },
+ {
+  "pt": "1 praia",
+  "en": "1 beach",
+  "es": "1 playa"
+ },
+ {
+  "pt": " praia",
+  "en": " beach",
+  "es": " playa"
+ },
+ {
+  "pt": " praias",
+  "en": " beaches",
+  "es": " playas"
+ },
+ {
+  "pt": "Nenhuma praia",
+  "en": "No beaches",
+  "es": "Ninguna playa"
+ },
+ {
+  "pt": " · distâncias desde a sua última localização",
+  "en": " · distances from your last location",
+  "es": " · distancias desde su última ubicación"
+ },
+ {
+  "pt": "Cidade, vila ou aldeia",
+  "en": "City, town or village",
+  "es": "Ciudad, pueblo o aldea"
+ },
+ {
+  "pt": "Praias perto de ",
+  "en": "Beaches near ",
+  "es": "Playas cerca de "
+ },
+ {
+  "pt": "Até ",
+  "en": "Up to ",
+  "es": "Hasta "
+ },
+ {
+  "pt": " · mar",
+  "en": " · ocean",
+  "es": " · mar"
+ },
+ {
+  "pt": " · fluviais",
+  "en": " · river",
+  "es": " · fluviales"
+ },
+ {
+  "pt": " · água boa ou excelente",
+  "en": " · good or excellent water",
+  "es": " · agua buena o excelente"
+ },
+ {
+  "pt": " · água excelente",
+  "en": " · excellent water",
+  "es": " · agua excelente"
+ },
+ {
+  "pt": " · água boa",
+  "en": " · good water",
+  "es": " · agua buena"
+ },
+ {
+  "pt": " · tranquilas",
+  "en": " · quiet",
+  "es": " · tranquilas"
+ },
+ {
+  "pt": "Distrito de ",
+  "en": "District of ",
+  "es": "Distrito de "
+ },
+ {
+  "pt": "Distrito do ",
+  "en": "District of ",
+  "es": "Distrito de "
+ },
+ {
+  "pt": "Distrito da ",
+  "en": "District of ",
+  "es": "Distrito de "
+ },
+ {
+  "pt": "Açores",
+  "en": "Azores",
+  "es": "Azores"
+ },
+ {
+  "pt": "Não há praias assim num raio de ",
+  "en": "There are no beaches like this within ",
+  "es": "No hay playas así en un radio de "
+ },
+ {
+  "pt": "Não foram encontradas praias num raio de ",
+  "en": "No beaches were found within ",
+  "es": "No se han encontrado playas en un radio de "
+ },
+ {
+  "pt": " de ",
+  "en": " of ",
+  "es": " de "
+ },
+ {
+  "pt": ". Aumente a distância ou tire os outros filtros.",
+  "en": ". Increase the distance or remove the other filters.",
+  "es": ". Aumente la distancia o quite los demás filtros."
+ },
+ {
+  "pt": ". Aumente a distância ou altere os filtros.",
+  "en": ". Increase the distance or change the filters.",
+  "es": ". Aumente la distancia o cambie los filtros."
+ },
+ {
+  "pt": "Melhores para ",
+  "en": "Best for ",
+  "es": "Las mejores para "
+ },
+ {
+  "pt": "hoje",
+  "en": "today",
+  "es": "hoy"
+ },
+ {
+  "pt": "amanhã",
+  "en": "tomorrow",
+  "es": "mañana"
+ },
+ {
+  "pt": "domingo     segunda     terça       quarta      quinta      sexta       sábado      ",
+  "en": "Sunday      Monday      Tuesday     Wednesday   Thursday    Friday      Saturday    ",
+  "es": "el domingo  el lunes    el martes   el miércolesel jueves   el viernes  el sábado   "
+ },
+ {
+  "pt": "DomSegTerQuaQuiSexSáb",
+  "en": "SunMonTueWedThuFriSat",
+  "es": "DomLunMarMiéJueVieSáb"
+ },
+ {
+  "pt": "Pelo BeachScore, distância, vento e tempo ",
+  "en": "By BeachScore, distance, wind and weather ",
+  "es": "Por BeachScore, distancia, viento y tiempo "
+ },
+ {
+  "pt": "agora",
+  "en": "right now",
+  "es": "de ahora"
+ },
+ {
+  "pt": "previsto para esse dia",
+  "en": "forecast for that day",
+  "es": "previstos para ese día"
+ },
+ {
+  "pt": "A sua posição",
+  "en": "Your location",
+  "es": "Su ubicación"
+ },
+ {
+  "pt": "Não foi possível procurar a localidade. Verifique a internet e tente de novo.",
+  "en": "The place could not be searched for. Check your internet connection and try again.",
+  "es": "No se ha podido buscar la localidad. Compruebe la conexión a internet e inténtelo de nuevo."
+ },
+ {
+  "pt": "Não encontrámos “",
+  "en": "We could not find “",
+  "es": "No hemos encontrado “"
+ },
+ {
+  "pt": "” em Portugal. Experimente uma cidade, vila ou aldeia.",
+  "en": "” in Portugal. Try a city, town or village.",
+  "es": "” en Portugal. Pruebe con una ciudad, un pueblo o una aldea."
+ }
+]

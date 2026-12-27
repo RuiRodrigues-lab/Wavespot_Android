@@ -1,0 +1,479 @@
+{
+  "@@locale": "pt",
+  "totalPraias": "{n, plural, =0{Nenhuma praia} =1{1 praia} other{{n} praias}}",
+  "@totalPraias": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "totalVotos": "{n, plural, =1{1 voto} other{{n} votos}}",
+  "@totalVotos": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "avaliacaoValor": "Avaliação: {nota}",
+  "@avaliacaoValor": {
+    "placeholders": {
+      "nota": {
+        "type": "String"
+      }
+    }
+  },
+  "removerDosFavoritosPraia": "Remover dos favoritos: {praia}",
+  "@removerDosFavoritosPraia": {
+    "placeholders": {
+      "praia": {
+        "type": "String"
+      }
+    }
+  },
+  "adicionarAosFavoritosPraia": "Adicionar aos favoritos: {praia}",
+  "@adicionarAosFavoritosPraia": {
+    "placeholders": {
+      "praia": {
+        "type": "String"
+      }
+    }
+  },
+  "removerVisitaPraia": "Remover a visita a {praia}",
+  "@removerVisitaPraia": {
+    "placeholders": {
+      "praia": {
+        "type": "String"
+      }
+    }
+  },
+  "aguaClasse": "Água: {classe}",
+  "@aguaClasse": {
+    "placeholders": {
+      "classe": {
+        "type": "String"
+      }
+    }
+  },
+  "qualidadeDaAguaClasse": "Qualidade da água: {classe}",
+  "@qualidadeDaAguaClasse": {
+    "placeholders": {
+      "classe": {
+        "type": "String"
+      }
+    }
+  },
+  "distanciaKm": "Distância: {km} km",
+  "@distanciaKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "distanciaAKm": "Distância a {local}: {km} km",
+  "@distanciaAKm": {
+    "placeholders": {
+      "local": {
+        "type": "String"
+      },
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "aKm": "a {km} km",
+  "@aKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "hojeDetalhe": "Hoje, {texto}",
+  "@hojeDetalhe": {
+    "placeholders": {
+      "texto": {
+        "type": "String"
+      }
+    }
+  },
+  "amanhaDetalhe": "Amanhã, {texto}",
+  "@amanhaDetalhe": {
+    "placeholders": {
+      "texto": {
+        "type": "String"
+      }
+    }
+  },
+  "tempoAgora": "Agora: {tempo}",
+  "@tempoAgora": {
+    "placeholders": {
+      "tempo": {
+        "type": "String"
+      }
+    }
+  },
+  "visitadaEm": "Visitada em {data}",
+  "@visitadaEm": {
+    "placeholders": {
+      "data": {
+        "type": "String"
+      }
+    }
+  },
+  "visitadaEmMinuscula": "visitada em {data}",
+  "@visitadaEmMinuscula": {
+    "placeholders": {
+      "data": {
+        "type": "String"
+      }
+    }
+  },
+  "linkCopiadoCom": "Link copiado, com {n, plural, =1{1 praia} other{{n} praias}}",
+  "@linkCopiadoCom": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "praiasAdicionadas": "{n, plural, =1{1 praia adicionada aos favoritos} other{{n} praias adicionadas aos favoritos}}",
+  "@praiasAdicionadas": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "recebeuLista": "Recebeu uma lista com {n, plural, =1{1 praia} other{{n} praias}}",
+  "@recebeuLista": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "praiasDoLinkQueJaNaoExistem": "{n, plural, =1{Outra praia do link já não existe na lista do WaveSpot.} other{Outras {n} praias do link já não existem na lista do WaveSpot.}}",
+  "@praiasDoLinkQueJaNaoExistem": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adicionarPraiasAosFavoritos": "Adicionar {n, plural, =1{1 praia} other{{n} praias}} aos favoritos",
+  "@adicionarPraiasAosFavoritos": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "praiaFoiRemovida": "{praia} foi removida",
+  "@praiaFoiRemovida": {
+    "placeholders": {
+      "praia": {
+        "type": "String"
+      }
+    }
+  },
+  "praiasPertoDe": "Praias perto de {local}",
+  "@praiasPertoDe": {
+    "placeholders": {
+      "local": {
+        "type": "String"
+      }
+    }
+  },
+  "ateKm": "Até {km} km",
+  "@ateKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "filtroMar": "mar",
+  "filtroFluviais": "fluviais",
+  "filtroAguaBoaOuExcelente": "água boa ou excelente",
+  "filtroAguaExcelente": "água excelente",
+  "filtroAguaBoa": "água boa",
+  "filtroTranquilas": "tranquilas",
+  "distanciasDesdeUltimaLocalizacao": "distâncias desde a sua última localização",
+  "semPraiasAssimNoRaio": "Não há praias assim num raio de {km} km. Aumente a distância ou tire os outros filtros.",
+  "@semPraiasAssimNoRaio": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "semPraiasAssimNoRaioDe": "Não há praias assim num raio de {km} km de {local}. Aumente a distância ou tire os outros filtros.",
+  "@semPraiasAssimNoRaioDe": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      },
+      "local": {
+        "type": "String"
+      }
+    }
+  },
+  "semPraiasNoRaio": "Não foram encontradas praias num raio de {km} km. Aumente a distância ou altere os filtros.",
+  "@semPraiasNoRaio": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "semPraiasNoRaioDe": "Não foram encontradas praias num raio de {km} km de {local}. Aumente a distância ou altere os filtros.",
+  "@semPraiasNoRaioDe": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      },
+      "local": {
+        "type": "String"
+      }
+    }
+  },
+  "melhoresPara": "Melhores para {dia}",
+  "@melhoresPara": {
+    "placeholders": {
+      "dia": {
+        "type": "String"
+      }
+    }
+  },
+  "criterioSugestoesHoje": "Pelo BeachScore, distância, vento e tempo agora",
+  "criterioSugestoesOutroDia": "Pelo BeachScore, distância, vento e tempo previsto para esse dia",
+  "diaDaSemana": "{d, select, 0{domingo} 1{segunda} 2{terça} 3{quarta} 4{quinta} 5{sexta} other{sábado}}",
+  "@diaDaSemana": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "diaDaSemanaCurto": "{d, select, 0{Dom} 1{Seg} 2{Ter} 3{Qua} 4{Qui} 5{Sex} other{Sáb}}",
+  "@diaDaSemanaCurto": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "localidadeNaoEncontrada": "Não encontrámos “{texto}” em Portugal. Experimente uma cidade, vila ou aldeia.",
+  "@localidadeNaoEncontrada": {
+    "placeholders": {
+      "texto": {
+        "type": "String"
+      }
+    }
+  },
+  "avisosDoIpmaZona": "Avisos do IPMA ({zona})",
+  "@avisosDoIpmaZona": {
+    "placeholders": {
+      "zona": {
+        "type": "String"
+      }
+    }
+  },
+  "naoFoiPossivelRemoverAPraiaDosFavoritos": "Não foi possível remover a praia dos favoritos",
+  "naoFoiPossivelPartilharAsFavoritas": "Não foi possível partilhar as favoritas",
+  "naoFoiPossivelSaberOndeEstaVerifiqueSe": "Não foi possível saber onde está. Verifique se a localização está ligada.",
+  "visitaRemovida": "Visita removida",
+  "linkDaPraiaCopiado": "Link da praia copiado",
+  "naoFoiPossivelPartilharAPraia": "Não foi possível partilhar a praia",
+  "praiaAdicionadaAosFavoritos": "Praia adicionada aos favoritos",
+  "praiaRemovidaDosFavoritos": "Praia removida dos favoritos",
+  "visitaGuardada": "Visita guardada",
+  "escolhaADataDaVisitaNaoPodeSer": "Escolha a data da visita. Não pode ser no futuro.",
+  "aindaNaoHaPraiasNoTelefoneLigueSe": "Ainda não há praias no telefone. Ligue-se à internet e toque em Sincronizar Praias.",
+  "naoFoiPossivelSaberOndeEstaLigueA": "Não foi possível saber onde está. Ligue a localização do telefone e autorize a app a usá-la, ou procure noutra localidade.",
+  "semGpsPodeProcurarNoutraLocalidade": "Sem GPS. Pode procurar noutra localidade.",
+  "autorizeONavegadorAUsarOGpsOu": "Autorize o navegador a usar o GPS, ou procure noutra localidade.",
+  "listaDePraiasEUltimaPosicaoApagadasAs": "Lista de praias e última posição apagadas. As favoritas e as visitadas continuam guardadas.",
+  "semLigacaoAInternetAListaNaoFoi": "Sem ligação à internet. A lista não foi apagada, porque agora não a conseguia voltar a descarregar.",
+  "semLigacaoAInternetLigueSeARede": "Sem ligação à internet. Ligue-se à rede para atualizar as praias.",
+  "naoFoiPossivelAtualizarAsPraiasOsDados": "Não foi possível atualizar as praias. Os dados guardados foram mantidos.",
+  "asMinhasPraias": "As minhas praias",
+  "detalheDaPraia": "Detalhe da praia",
+  "escrevaONomeDeUmaCidadeVilaOu": "Escreva o nome de uma cidade, vila ou aldeia.",
+  "pesquisarPraias": "Pesquisar Praias",
+  "informacao": "Informação",
+  "saltarParaOConteudoCarregueEmEnter": "Saltar para o conteúdo (carregue em Enter)",
+  "listaDePraiasRecebida": "Lista de praias recebida",
+  "irParaAPesquisa": "Ir para a pesquisa",
+  "voltar": "Voltar",
+  "lingua": "Língua",
+  "aindaNaoAdicionouNenhumaPraiaAosFavoritos": "Ainda não adicionou nenhuma praia aos favoritos",
+  "nesteTelefone": "Neste telefone",
+  "praiasGuardadas": "Praias guardadas",
+  "ultimaVerificacao": "Última verificação",
+  "favoritas": "Favoritas",
+  "praiasVisitadas": "Praias visitadas",
+  "fontesDosDados": "Fontes dos dados",
+  "praiasQualidadeDaAguaEBeachscore": "Praias, qualidade da água e BeachScore",
+  "avaliacoesEVotos": "Avaliações e votos",
+  "tempoOndasMaresELocalidades": "Tempo, ondas, marés e localidades",
+  "avisosMeteorologicos": "Avisos meteorológicos",
+  "mapa": "Mapa",
+  "oOpenMeteoRecebeAsCoordenadasDasPraias": "O Open-Meteo recebe as coordenadas das praias e o nome da localidade que escrever. A sua posição não lhe é enviada.",
+  "projectoDeGeoanalitica": "Projecto de Geoanalítica",
+  "aplicacaoMobileDeApoioAoTurismoBalnearSustentavel": "Aplicação Mobile de Apoio ao Turismo Balnear Sustentável baseada em Sistemas de Informação Geográfica",
+  "anoLetivo": "Ano letivo",
+  "docente": "Docente",
+  "discente": "Discente",
+  "fechar": "Fechar",
+  "procurarPeloNomeDaPraia": "Procurar pelo nome da praia",
+  "apagarAListaDePraiasDescarregada": "Apagar a lista de praias descarregada",
+  "pesquisar": "Pesquisar",
+  "favoritos": "Favoritos",
+  "visitadas": "Visitadas",
+  "aindaNaoMarcouNenhumaPraiaComoVisitadaAbra": "Ainda não marcou nenhuma praia como visitada. Abra uma praia e toque em “Já visitei esta praia”.",
+  "anular": "Anular",
+  "procurarPraias": "Procurar praias",
+  "boaAguaBoaAvaliacaoEPoucosVotosNo": "Boa água, boa avaliação e poucos votos no Google",
+  "avaliacoesPorConfirmar": "Avaliações por confirmar",
+  "reset": "Reset",
+  "dadosDoProjeto": "Dados do projeto",
+  "limpar": "Limpar",
+  "partilharAsFavoritas": "Partilhar as favoritas",
+  "mostrarADistanciaACadaPraia": "Mostrar a distância a cada praia",
+  "atualizarPraias": "Atualizar praias",
+  "paraMoverOMapaUseDoisDedos": "Para mover o mapa, use dois dedos.",
+  "aProcurarAPraia": "A procurar a praia…",
+  "pertoDeMim": "Perto de mim",
+  "noutraLocalidade": "Noutra localidade",
+  "filtroPraiaOceano": "Praia Oceano",
+  "filtroPraiaFluvial": "Praia Fluvial",
+  "aguaExcelente": "Água Excelente",
+  "aguaBoa": "Água Boa",
+  "maisTranquilas": "Mais tranquilas",
+  "localizarPraias": "Localizar Praias",
+  "novaPesquisa": "Nova pesquisa",
+  "avisosDoIpma": "Avisos do IPMA",
+  "jaEstaoTodasNosSeusFavoritos": "Já estão todas nos seus favoritos.",
+  "navegarAteAPraia": "Navegar até à praia",
+  "partilhar": "Partilhar",
+  "avaliacaoPorConfirmarEstaPraiaTemOMesmo": "Avaliação por confirmar: esta praia tem o mesmo código do Google que outra distante, e os valores podem ser da outra.",
+  "qualidadeDaAgua": "Qualidade da água",
+  "coordenadas": "Coordenadas",
+  "semInternetOFundoDoMapaPodeNao": "Sem internet: o fundo do mapa pode não aparecer.",
+  "procurar": "Procurar",
+  "lista": "Lista",
+  "ordenarPor": "Ordenar por",
+  "semInternetOFundoDoMapaPodeNao2": "Sem internet: o fundo do mapa pode não aparecer. As praias continuam marcadas.",
+  "remover": "Remover",
+  "navegarParaGoogleMaps": "Navegar para Google Maps",
+  "imagemIlustrativaDeUmaPraiaFluvial": "Imagem ilustrativa de uma praia fluvial",
+  "imagemIlustrativaDeUmaPraiaDeMar": "Imagem ilustrativa de uma praia de mar",
+  "tempoHoraAHora": "Tempo hora a hora",
+  "ondasHoraAHora": "Ondas hora a hora",
+  "localidadeOndeProcurarPraias": "Localidade onde procurar praias",
+  "tipoDePraia": "Tipo de praia",
+  "distanciaMaximaEmKm": "Distância máxima, em km",
+  "soPraiasTranquilas": "Só praias tranquilas",
+  "agoraNao": "Agora não",
+  "praiaTranquila": "Praia tranquila",
+  "jaVisitada": "Já visitada",
+  "avaliacao": "Avaliação",
+  "votosNoGoogle": "Votos no Google",
+  "emCadaHoraTemperaturaVentoProbabilidadeDeChuva": "Em cada hora: temperatura, vento, probabilidade de chuva e índice UV.",
+  "ondasParaSurf": "Ondas para surf",
+  "emCadaHoraAlturaDasOndasPeriodoDe": "Em cada hora: altura das ondas, período, de onde vêm e força do vento. Valores ao largo, calculados por um modelo. Junto à praia podem ser diferentes.",
+  "aMinhaVisita": "A minha visita",
+  "praiasPertoDesta": "Praias perto desta",
+  "qualDestasLocalidades": "Qual destas localidades?",
+  "tirarOsFiltros": "Tirar os filtros",
+  "distancia": "Distância",
+  "jaEFavorita": "já é favorita",
+  "tentarDeNovo": "Tentar de novo",
+  "agoraTitulo": "Agora",
+  "minimaEMaxima": "Mínima e máxima",
+  "vento": "Vento",
+  "indiceUvMaximo": "Índice UV máximo",
+  "alturaDasOndas": "Altura das ondas",
+  "aguaDoMar": "Água do mar",
+  "proximaMareCheia": "Próxima maré cheia",
+  "proximaMareVazia": "Próxima maré vazia",
+  "maresAproximadasCalculadasPorUmModeloNaoServem": "Marés aproximadas, calculadas por um modelo. Não servem para navegação.",
+  "dadosDoTempoOpenMeteoCom": "Dados do tempo: Open-Meteo.com",
+  "aLerOTempo": "A ler o tempo…",
+  "melhorHoraParaIr": "Melhor hora para ir",
+  "as3HorasComMelhorTemperaturaVentoChuva": "As 3 horas com melhor temperatura, vento, chuva e índice UV",
+  "proximos7Dias": "Próximos 7 dias",
+  "temperaturaVentoEIndiceUvMaximosDeCada": "Temperatura, vento e índice UV máximos de cada dia",
+  "data": "Data",
+  "notaOpcional": "Nota (opcional)",
+  "jaVisiteiEstaPraia": "Já visitei esta praia",
+  "aindaNaoTemAsPraiasGuardadasNoTelefone": "Ainda não tem as praias guardadas no telefone.",
+  "nenhumaPraiaComEsseNome": "Nenhuma praia com esse nome.",
+  "todas": "Todas",
+  "mar": "Mar",
+  "fluvial": "Fluvial",
+  "boaOuMelhor": "Boa ou melhor",
+  "classeExcelente": "Excelente",
+  "navegar": "Navegar",
+  "verDetalhes": "Ver detalhes",
+  "nascerDoSol": "Nascer do sol",
+  "porDoSol": "Pôr do sol",
+  "naoFoiPossivelLerOTempoPrecisaDe": "Não foi possível ler o tempo. Precisa de internet.",
+  "cancelar": "Cancelar",
+  "guardar": "Guardar",
+  "removerVisita": "Remover visita",
+  "editar": "Editar",
+  "hojeTitulo": "Hoje",
+  "amanhaTitulo": "Amanhã",
+  "naoFoiPossivelVerOTempoPrecisaDe": "Não foi possível ver o tempo. Precisa de internet.",
+  "aVerOTempoEmCadaPraia": "A ver o tempo em cada praia…",
+  "sincronizarPraias": "Sincronizar praias",
+  "aCarregar": "Loading",
+  "distanciaEmKm": "Distância em km:",
+  "naoFoiPossivelGuardarAAlteracaoTenteDe": "Não foi possível guardar a alteração. Tente de novo.",
+  "aAppSoTemPraiasDePortugalContinental": "A app só tem praias de Portugal continental. Procure noutra localidade.",
+  "filtrar": "Filtrar",
+  "removerDosFavoritos": "Remover dos favoritos",
+  "adicionarAosFavoritos": "Adicionar aos favoritos",
+  "estaPraiaAindaNaoEstaNesteTelefoneE": "Esta praia ainda não está neste telefone e não foi possível ir buscá-la. Verifique a internet e abra o link de novo.",
+  "estaPraiaJaNaoEstaNaListaAtualize": "Esta praia já não está na lista. Atualize as praias e pesquise de novo.",
+  "praiaFluvial": "Praia fluvial",
+  "praiaDeMar": "Praia de mar",
+  "fonteIpma": "Fonte: IPMA",
+  "classeBoa": "Boa",
+  "classeAceitavel": "Aceitável",
+  "classeMa": "Má",
+  "classeNaoIdentificada": "Não identificada",
+  "classeSemDados": "sem dados",
+  "tempoHoje": "Tempo hoje",
+  "tempoEMarHoje": "Tempo e mar hoje",
+  "fraco": "fraco",
+  "moderado": "moderado",
+  "forte": "forte",
+  "estacionamentoBarAguaFria": "Estacionamento, bar, água fria…",
+  "removerEstaVisitaEANota": "Remover esta visita e a nota?",
+  "avaliacaoPorConfirmar": "Avaliação por confirmar",
+  "porConfirmar": "por confirmar",
+  "estaPraiaJaNaoEstaNaListaAtualize2": "Esta praia já não está na lista. Atualize as praias em Informação.",
+  "aListaDePraiasNaoEstaNoTelefone": "A lista de praias não está no telefone. Sincronize as praias em Informação.",
+  "aLerAListaDePraiasQueRecebeu": "A ler a lista de praias que recebeu…",
+  "naoFoiPossivelLerAListaQueRecebeu": "Não foi possível ler a lista que recebeu",
+  "asPraiasAindaNaoEstaoNesteTelefonePrecisa": "As praias ainda não estão neste telefone. Precisa de internet da primeira vez.",
+  "oLinkEstaIncompletoPecaAQuemO": "O link está incompleto. Peça a quem o enviou que o partilhe outra vez.",
+  "aindaNao": "ainda não",
+  "istoApagaDoTelefoneASuaUltimaPosicao": "Isto apaga do telefone a sua última posição e a lista de praias descarregada, que só volta com internet. As favoritas e as visitadas ficam guardadas. Deseja continuar?",
+  "praiasAtualizadas": "Praias atualizadas",
+  "asPraiasJaEstavamEmDia": "As praias já estavam em dia",
+  "cidadeVilaOuAldeia": "Cidade, vila ou aldeia",
+  "acores": "Açores",
+  "hoje": "hoje",
+  "amanha": "amanhã",
+  "agora": "agora",
+  "previstoParaEsseDia": "previsto para esse dia",
+  "aSuaPosicao": "A sua posição",
+  "naoFoiPossivelProcurarALocalidadeVerifiqueA": "Não foi possível procurar a localidade. Verifique a internet e tente de novo."
+}

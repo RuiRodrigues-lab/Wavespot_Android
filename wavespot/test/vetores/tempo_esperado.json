@@ -1,0 +1,1889 @@
+[
+ {
+  "caso": "Praia da Falésia (mar)",
+  "lingua": "pt-PT",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=37.083398&longitude=-8.159139&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7",
+   "https://marine-api.open-meteo.com/v1/marine?latitude=37.083398&longitude=-8.159139&current=wave_height,sea_surface_temperature&hourly=sea_level_height_msl,wave_height,wave_period,wave_direction&timezone=auto&timeformat=unixtime&forecast_days=3"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "15 °C, céu limpo",
+   "MinimaMaxima": "12 / 20 °C",
+   "Vento": "8 km/h",
+   "IndiceUV": "3 (moderado)",
+   "Ondas": "0,3 m",
+   "Agua": "16 °C",
+   "MareCheia": "amanhã, cerca das 05:50",
+   "MareVazia": "hoje, cerca das 23:30",
+   "NascerSol": "07:44",
+   "PorSol": "17:22",
+   "Dias": [
+    {
+     "Dia": "Hoje",
+     "Resumo": "Céu pouco nublado",
+     "Maxima": "20 °C",
+     "Detalhe": "Vento 13 km/h · UV 3"
+    },
+    {
+     "Dia": "Amanhã",
+     "Resumo": "Parcialmente nublado",
+     "Maxima": "18 °C",
+     "Detalhe": "Vento 17 km/h · UV 3"
+    },
+    {
+     "Dia": "Terça, 29/12",
+     "Resumo": "Céu encoberto",
+     "Maxima": "17 °C",
+     "Detalhe": "Vento 11 km/h · UV 3"
+    },
+    {
+     "Dia": "Quarta, 30/12",
+     "Resumo": "Céu encoberto",
+     "Maxima": "16 °C",
+     "Detalhe": "Vento 12 km/h · UV 3"
+    },
+    {
+     "Dia": "Quinta, 31/12",
+     "Resumo": "Céu encoberto",
+     "Maxima": "16 °C",
+     "Detalhe": "Vento 21 km/h · UV 3"
+    },
+    {
+     "Dia": "Sexta, 01/01",
+     "Resumo": "Parcialmente nublado",
+     "Maxima": "15 °C",
+     "Detalhe": "Vento 16 km/h · UV 3"
+    },
+    {
+     "Dia": "Sábado, 02/01",
+     "Resumo": "Céu encoberto",
+     "Maxima": "17 °C",
+     "Detalhe": "Vento 21 km/h · UV 3"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "das 12h às 15h",
+     "Detalhe": "18 °C · vento até 16 km/h · chuva 0 % · UV até 3",
+     "Aviso": "Mesmo assim, conte com tempo fresco.",
+     "Horas": [
+      {
+       "Hora": "8h",
+       "Temperatura": "10",
+       "Vento": "7",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8h: 10 °C, vento 7 km/h, chuva 0 %, UV 0"
+      },
+      {
+       "Hora": "9h",
+       "Temperatura": "11",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9h: 11 °C, vento 6 km/h, chuva 0 %, UV 0"
+      },
+      {
+       "Hora": "10h",
+       "Temperatura": "13",
+       "Vento": "5",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10h: 13 °C, vento 5 km/h, chuva 0 %, UV 1"
+      },
+      {
+       "Hora": "11h",
+       "Temperatura": "16",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11h: 16 °C, vento 4 km/h, chuva 0 %, UV 2"
+      },
+      {
+       "Hora": "12h",
+       "Temperatura": "18",
+       "Vento": "13",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "12h: 18 °C, vento 13 km/h, chuva 0 %, UV 3"
+      },
+      {
+       "Hora": "13h",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13h: 18 °C, vento 16 km/h, chuva 0 %, UV 3"
+      },
+      {
+       "Hora": "14h",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "14h: 18 °C, vento 16 km/h, chuva 0 %, UV 3"
+      },
+      {
+       "Hora": "15h",
+       "Temperatura": "17",
+       "Vento": "17",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15h: 17 °C, vento 17 km/h, chuva 0 %, UV 2"
+      },
+      {
+       "Hora": "16h",
+       "Temperatura": "16",
+       "Vento": "15",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16h: 16 °C, vento 15 km/h, chuva 0 %, UV 1"
+      },
+      {
+       "Hora": "17h",
+       "Temperatura": "15",
+       "Vento": "10",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17h: 15 °C, vento 10 km/h, chuva 0 %, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "Ondas de 0,2 a 0,3 m, de oeste",
+     "Detalhe": "Período de 5 a 9 s · vento fraco das 8h às 13h",
+     "Horas": [
+      {
+       "Hora": "8h",
+       "Altura": "0,2 m",
+       "Periodo": "9 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "8h: ondas de 0,2 m, período de 9 segundos, de oeste. Vento fraco, 7 km/h"
+      },
+      {
+       "Hora": "9h",
+       "Altura": "0,2 m",
+       "Periodo": "9 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "9h: ondas de 0,2 m, período de 9 segundos, de oeste. Vento fraco, 6 km/h"
+      },
+      {
+       "Hora": "10h",
+       "Altura": "0,2 m",
+       "Periodo": "9 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "10h: ondas de 0,2 m, período de 9 segundos, de oeste. Vento fraco, 5 km/h"
+      },
+      {
+       "Hora": "11h",
+       "Altura": "0,2 m",
+       "Periodo": "9 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "11h: ondas de 0,2 m, período de 9 segundos, de oeste. Vento fraco, 4 km/h"
+      },
+      {
+       "Hora": "12h",
+       "Altura": "0,2 m",
+       "Periodo": "8 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "12h: ondas de 0,2 m, período de 8 segundos, de oeste. Vento fraco, 13 km/h"
+      },
+      {
+       "Hora": "13h",
+       "Altura": "0,2 m",
+       "Periodo": "8 s",
+       "Direcao": "SO",
+       "Vento": "moderado",
+       "Descricao": "13h: ondas de 0,2 m, período de 8 segundos, de sudoeste. Vento moderado, 16 km/h"
+      },
+      {
+       "Hora": "14h",
+       "Altura": "0,2 m",
+       "Periodo": "7 s",
+       "Direcao": "SO",
+       "Vento": "moderado",
+       "Descricao": "14h: ondas de 0,2 m, período de 7 segundos, de sudoeste. Vento moderado, 16 km/h"
+      },
+      {
+       "Hora": "15h",
+       "Altura": "0,2 m",
+       "Periodo": "6 s",
+       "Direcao": "S",
+       "Vento": "moderado",
+       "Descricao": "15h: ondas de 0,2 m, período de 6 segundos, de sul. Vento moderado, 17 km/h"
+      },
+      {
+       "Hora": "16h",
+       "Altura": "0,3 m",
+       "Periodo": "5 s",
+       "Direcao": "S",
+       "Vento": "fraco",
+       "Descricao": "16h: ondas de 0,3 m, período de 5 segundos, de sul. Vento fraco, 15 km/h"
+      },
+      {
+       "Hora": "17h",
+       "Altura": "0,3 m",
+       "Periodo": "5 s",
+       "Direcao": "SE",
+       "Vento": "fraco",
+       "Descricao": "17h: ondas de 0,3 m, período de 5 segundos, de sudeste. Vento fraco, 10 km/h"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "caso": "Praia da Falésia (mar)",
+  "lingua": "en-GB",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=37.083398&longitude=-8.159139&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7",
+   "https://marine-api.open-meteo.com/v1/marine?latitude=37.083398&longitude=-8.159139&current=wave_height,sea_surface_temperature&hourly=sea_level_height_msl,wave_height,wave_period,wave_direction&timezone=auto&timeformat=unixtime&forecast_days=3"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "15 °C, clear sky",
+   "MinimaMaxima": "12 / 20 °C",
+   "Vento": "8 km/h",
+   "IndiceUV": "3 (moderate)",
+   "Ondas": "0.3 m",
+   "Agua": "16 °C",
+   "MareCheia": "tomorrow, around 05:50",
+   "MareVazia": "today, around 23:30",
+   "NascerSol": "07:44",
+   "PorSol": "17:22",
+   "Dias": [
+    {
+     "Dia": "Today",
+     "Resumo": "Mostly clear",
+     "Maxima": "20 °C",
+     "Detalhe": "Wind 13 km/h · UV 3"
+    },
+    {
+     "Dia": "Tomorrow",
+     "Resumo": "Partly cloudy",
+     "Maxima": "18 °C",
+     "Detalhe": "Wind 17 km/h · UV 3"
+    },
+    {
+     "Dia": "Tuesday, 29/12",
+     "Resumo": "Overcast",
+     "Maxima": "17 °C",
+     "Detalhe": "Wind 11 km/h · UV 3"
+    },
+    {
+     "Dia": "Wednesday, 30/12",
+     "Resumo": "Overcast",
+     "Maxima": "16 °C",
+     "Detalhe": "Wind 12 km/h · UV 3"
+    },
+    {
+     "Dia": "Thursday, 31/12",
+     "Resumo": "Overcast",
+     "Maxima": "16 °C",
+     "Detalhe": "Wind 21 km/h · UV 3"
+    },
+    {
+     "Dia": "Friday, 01/01",
+     "Resumo": "Partly cloudy",
+     "Maxima": "15 °C",
+     "Detalhe": "Wind 16 km/h · UV 3"
+    },
+    {
+     "Dia": "Saturday, 02/01",
+     "Resumo": "Overcast",
+     "Maxima": "17 °C",
+     "Detalhe": "Wind 21 km/h · UV 3"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "12:00 to 15:00",
+     "Detalhe": "18 °C · wind up to 16 km/h · rain 0% · UV up to 3",
+     "Aviso": "Even so, expect cool weather.",
+     "Horas": [
+      {
+       "Hora": "8:00",
+       "Temperatura": "10",
+       "Vento": "7",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8:00: 10 °C, wind 7 km/h, rain 0%, UV 0"
+      },
+      {
+       "Hora": "9:00",
+       "Temperatura": "11",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9:00: 11 °C, wind 6 km/h, rain 0%, UV 0"
+      },
+      {
+       "Hora": "10:00",
+       "Temperatura": "13",
+       "Vento": "5",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10:00: 13 °C, wind 5 km/h, rain 0%, UV 1"
+      },
+      {
+       "Hora": "11:00",
+       "Temperatura": "16",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11:00: 16 °C, wind 4 km/h, rain 0%, UV 2"
+      },
+      {
+       "Hora": "12:00",
+       "Temperatura": "18",
+       "Vento": "13",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "12:00: 18 °C, wind 13 km/h, rain 0%, UV 3"
+      },
+      {
+       "Hora": "13:00",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13:00: 18 °C, wind 16 km/h, rain 0%, UV 3"
+      },
+      {
+       "Hora": "14:00",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "14:00: 18 °C, wind 16 km/h, rain 0%, UV 3"
+      },
+      {
+       "Hora": "15:00",
+       "Temperatura": "17",
+       "Vento": "17",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15:00: 17 °C, wind 17 km/h, rain 0%, UV 2"
+      },
+      {
+       "Hora": "16:00",
+       "Temperatura": "16",
+       "Vento": "15",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16:00: 16 °C, wind 15 km/h, rain 0%, UV 1"
+      },
+      {
+       "Hora": "17:00",
+       "Temperatura": "15",
+       "Vento": "10",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17:00: 15 °C, wind 10 km/h, rain 0%, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "Waves of 0.2 to 0.3 m, from the west",
+     "Detalhe": "Period of 5 to 9 s · light wind 8:00 to 13:00",
+     "Horas": [
+      {
+       "Hora": "8:00",
+       "Altura": "0.2 m",
+       "Periodo": "9 s",
+       "Direcao": "W",
+       "Vento": "fraco",
+       "Descricao": "8:00: waves of 0.2 m, period of 9 seconds, from the west. Light wind, 7 km/h"
+      },
+      {
+       "Hora": "9:00",
+       "Altura": "0.2 m",
+       "Periodo": "9 s",
+       "Direcao": "W",
+       "Vento": "fraco",
+       "Descricao": "9:00: waves of 0.2 m, period of 9 seconds, from the west. Light wind, 6 km/h"
+      },
+      {
+       "Hora": "10:00",
+       "Altura": "0.2 m",
+       "Periodo": "9 s",
+       "Direcao": "W",
+       "Vento": "fraco",
+       "Descricao": "10:00: waves of 0.2 m, period of 9 seconds, from the west. Light wind, 5 km/h"
+      },
+      {
+       "Hora": "11:00",
+       "Altura": "0.2 m",
+       "Periodo": "9 s",
+       "Direcao": "W",
+       "Vento": "fraco",
+       "Descricao": "11:00: waves of 0.2 m, period of 9 seconds, from the west. Light wind, 4 km/h"
+      },
+      {
+       "Hora": "12:00",
+       "Altura": "0.2 m",
+       "Periodo": "8 s",
+       "Direcao": "W",
+       "Vento": "fraco",
+       "Descricao": "12:00: waves of 0.2 m, period of 8 seconds, from the west. Light wind, 13 km/h"
+      },
+      {
+       "Hora": "13:00",
+       "Altura": "0.2 m",
+       "Periodo": "8 s",
+       "Direcao": "SW",
+       "Vento": "moderado",
+       "Descricao": "13:00: waves of 0.2 m, period of 8 seconds, from the south-west. Moderate wind, 16 km/h"
+      },
+      {
+       "Hora": "14:00",
+       "Altura": "0.2 m",
+       "Periodo": "7 s",
+       "Direcao": "SW",
+       "Vento": "moderado",
+       "Descricao": "14:00: waves of 0.2 m, period of 7 seconds, from the south-west. Moderate wind, 16 km/h"
+      },
+      {
+       "Hora": "15:00",
+       "Altura": "0.2 m",
+       "Periodo": "6 s",
+       "Direcao": "S",
+       "Vento": "moderado",
+       "Descricao": "15:00: waves of 0.2 m, period of 6 seconds, from the south. Moderate wind, 17 km/h"
+      },
+      {
+       "Hora": "16:00",
+       "Altura": "0.3 m",
+       "Periodo": "5 s",
+       "Direcao": "S",
+       "Vento": "fraco",
+       "Descricao": "16:00: waves of 0.3 m, period of 5 seconds, from the south. Light wind, 15 km/h"
+      },
+      {
+       "Hora": "17:00",
+       "Altura": "0.3 m",
+       "Periodo": "5 s",
+       "Direcao": "SE",
+       "Vento": "fraco",
+       "Descricao": "17:00: waves of 0.3 m, period of 5 seconds, from the south-east. Light wind, 10 km/h"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "caso": "Praia da Falésia (mar)",
+  "lingua": "es-ES",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=37.083398&longitude=-8.159139&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7",
+   "https://marine-api.open-meteo.com/v1/marine?latitude=37.083398&longitude=-8.159139&current=wave_height,sea_surface_temperature&hourly=sea_level_height_msl,wave_height,wave_period,wave_direction&timezone=auto&timeformat=unixtime&forecast_days=3"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "15 °C, cielo despejado",
+   "MinimaMaxima": "12 / 20 °C",
+   "Vento": "8 km/h",
+   "IndiceUV": "3 (moderado)",
+   "Ondas": "0,3 m",
+   "Agua": "16 °C",
+   "MareCheia": "mañana, sobre las 05:50",
+   "MareVazia": "hoy, sobre las 23:30",
+   "NascerSol": "07:44",
+   "PorSol": "17:22",
+   "Dias": [
+    {
+     "Dia": "Hoy",
+     "Resumo": "Poco nuboso",
+     "Maxima": "20 °C",
+     "Detalhe": "Viento 13 km/h · UV 3"
+    },
+    {
+     "Dia": "Mañana",
+     "Resumo": "Parcialmente nublado",
+     "Maxima": "18 °C",
+     "Detalhe": "Viento 17 km/h · UV 3"
+    },
+    {
+     "Dia": "Martes, 29/12",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "17 °C",
+     "Detalhe": "Viento 11 km/h · UV 3"
+    },
+    {
+     "Dia": "Miércoles, 30/12",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "16 °C",
+     "Detalhe": "Viento 12 km/h · UV 3"
+    },
+    {
+     "Dia": "Jueves, 31/12",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "16 °C",
+     "Detalhe": "Viento 21 km/h · UV 3"
+    },
+    {
+     "Dia": "Viernes, 01/01",
+     "Resumo": "Parcialmente nublado",
+     "Maxima": "15 °C",
+     "Detalhe": "Viento 16 km/h · UV 3"
+    },
+    {
+     "Dia": "Sábado, 02/01",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "17 °C",
+     "Detalhe": "Viento 21 km/h · UV 3"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "de 12 a 15 h",
+     "Detalhe": "18 °C · viento hasta 16 km/h · lluvia 0 % · UV hasta 3",
+     "Aviso": "Aun así, cuente con tiempo fresco.",
+     "Horas": [
+      {
+       "Hora": "8 h",
+       "Temperatura": "10",
+       "Vento": "7",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8 h: 10 °C, viento 7 km/h, lluvia 0 %, UV 0"
+      },
+      {
+       "Hora": "9 h",
+       "Temperatura": "11",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9 h: 11 °C, viento 6 km/h, lluvia 0 %, UV 0"
+      },
+      {
+       "Hora": "10 h",
+       "Temperatura": "13",
+       "Vento": "5",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10 h: 13 °C, viento 5 km/h, lluvia 0 %, UV 1"
+      },
+      {
+       "Hora": "11 h",
+       "Temperatura": "16",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11 h: 16 °C, viento 4 km/h, lluvia 0 %, UV 2"
+      },
+      {
+       "Hora": "12 h",
+       "Temperatura": "18",
+       "Vento": "13",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "12 h: 18 °C, viento 13 km/h, lluvia 0 %, UV 3"
+      },
+      {
+       "Hora": "13 h",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13 h: 18 °C, viento 16 km/h, lluvia 0 %, UV 3"
+      },
+      {
+       "Hora": "14 h",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "14 h: 18 °C, viento 16 km/h, lluvia 0 %, UV 3"
+      },
+      {
+       "Hora": "15 h",
+       "Temperatura": "17",
+       "Vento": "17",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15 h: 17 °C, viento 17 km/h, lluvia 0 %, UV 2"
+      },
+      {
+       "Hora": "16 h",
+       "Temperatura": "16",
+       "Vento": "15",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16 h: 16 °C, viento 15 km/h, lluvia 0 %, UV 1"
+      },
+      {
+       "Hora": "17 h",
+       "Temperatura": "15",
+       "Vento": "10",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17 h: 15 °C, viento 10 km/h, lluvia 0 %, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "Olas de 0,2 a 0,3 m, del oeste",
+     "Detalhe": "Período de 5 a 9 s · viento flojo de 8 a 13 h",
+     "Horas": [
+      {
+       "Hora": "8 h",
+       "Altura": "0,2 m",
+       "Periodo": "9 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "8 h: olas de 0,2 m, período de 9 segundos, del oeste. Viento flojo, 7 km/h"
+      },
+      {
+       "Hora": "9 h",
+       "Altura": "0,2 m",
+       "Periodo": "9 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "9 h: olas de 0,2 m, período de 9 segundos, del oeste. Viento flojo, 6 km/h"
+      },
+      {
+       "Hora": "10 h",
+       "Altura": "0,2 m",
+       "Periodo": "9 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "10 h: olas de 0,2 m, período de 9 segundos, del oeste. Viento flojo, 5 km/h"
+      },
+      {
+       "Hora": "11 h",
+       "Altura": "0,2 m",
+       "Periodo": "9 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "11 h: olas de 0,2 m, período de 9 segundos, del oeste. Viento flojo, 4 km/h"
+      },
+      {
+       "Hora": "12 h",
+       "Altura": "0,2 m",
+       "Periodo": "8 s",
+       "Direcao": "O",
+       "Vento": "fraco",
+       "Descricao": "12 h: olas de 0,2 m, período de 8 segundos, del oeste. Viento flojo, 13 km/h"
+      },
+      {
+       "Hora": "13 h",
+       "Altura": "0,2 m",
+       "Periodo": "8 s",
+       "Direcao": "SO",
+       "Vento": "moderado",
+       "Descricao": "13 h: olas de 0,2 m, período de 8 segundos, del suroeste. Viento moderado, 16 km/h"
+      },
+      {
+       "Hora": "14 h",
+       "Altura": "0,2 m",
+       "Periodo": "7 s",
+       "Direcao": "SO",
+       "Vento": "moderado",
+       "Descricao": "14 h: olas de 0,2 m, período de 7 segundos, del suroeste. Viento moderado, 16 km/h"
+      },
+      {
+       "Hora": "15 h",
+       "Altura": "0,2 m",
+       "Periodo": "6 s",
+       "Direcao": "S",
+       "Vento": "moderado",
+       "Descricao": "15 h: olas de 0,2 m, período de 6 segundos, del sur. Viento moderado, 17 km/h"
+      },
+      {
+       "Hora": "16 h",
+       "Altura": "0,3 m",
+       "Periodo": "5 s",
+       "Direcao": "S",
+       "Vento": "fraco",
+       "Descricao": "16 h: olas de 0,3 m, período de 5 segundos, del sur. Viento flojo, 15 km/h"
+      },
+      {
+       "Hora": "17 h",
+       "Altura": "0,3 m",
+       "Periodo": "5 s",
+       "Direcao": "SE",
+       "Vento": "fraco",
+       "Descricao": "17 h: olas de 0,3 m, período de 5 segundos, del sureste. Viento flojo, 10 km/h"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "caso": "Praia Fluvial de Piódão (fluvial)",
+  "lingua": "pt-PT",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=40.229537&longitude=-7.826276&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "7 °C, céu pouco nublado",
+   "MinimaMaxima": "5 / 11 °C",
+   "Vento": "5 km/h",
+   "IndiceUV": "2 (baixo)",
+   "Ondas": "",
+   "Agua": "",
+   "MareCheia": "",
+   "MareVazia": "",
+   "NascerSol": "07:52",
+   "PorSol": "17:12",
+   "Dias": [
+    {
+     "Dia": "Hoje",
+     "Resumo": "Céu encoberto",
+     "Maxima": "11 °C",
+     "Detalhe": "Vento 8 km/h · UV 2"
+    },
+    {
+     "Dia": "Amanhã",
+     "Resumo": "Céu encoberto",
+     "Maxima": "15 °C",
+     "Detalhe": "Vento 8 km/h · UV 3"
+    },
+    {
+     "Dia": "Terça, 29/12",
+     "Resumo": "Céu encoberto",
+     "Maxima": "15 °C",
+     "Detalhe": "Vento 8 km/h · UV 3"
+    },
+    {
+     "Dia": "Quarta, 30/12",
+     "Resumo": "Chuva",
+     "Maxima": "10 °C",
+     "Detalhe": "Vento 11 km/h · UV 2"
+    },
+    {
+     "Dia": "Quinta, 31/12",
+     "Resumo": "Céu encoberto",
+     "Maxima": "7 °C",
+     "Detalhe": "Vento 22 km/h · UV 2"
+    },
+    {
+     "Dia": "Sexta, 01/01",
+     "Resumo": "Céu encoberto",
+     "Maxima": "9 °C",
+     "Detalhe": "Vento 19 km/h · UV 2"
+    },
+    {
+     "Dia": "Sábado, 02/01",
+     "Resumo": "Chuva",
+     "Maxima": "12 °C",
+     "Detalhe": "Vento 21 km/h · UV 1"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "das 12h às 15h",
+     "Detalhe": "14 °C · vento até 4 km/h · chuva 0 % · UV até 3",
+     "Aviso": "Mesmo assim, conte com tempo fresco.",
+     "Horas": [
+      {
+       "Hora": "8h",
+       "Temperatura": "7",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8h: 7 °C, vento 6 km/h, chuva 0 %, UV 0"
+      },
+      {
+       "Hora": "9h",
+       "Temperatura": "8",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9h: 8 °C, vento 6 km/h, chuva 0 %, UV 0"
+      },
+      {
+       "Hora": "10h",
+       "Temperatura": "11",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10h: 11 °C, vento 4 km/h, chuva 0 %, UV 1"
+      },
+      {
+       "Hora": "11h",
+       "Temperatura": "13",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11h: 13 °C, vento 3 km/h, chuva 0 %, UV 2"
+      },
+      {
+       "Hora": "12h",
+       "Temperatura": "15",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": true,
+       "Descricao": "12h: 15 °C, vento 3 km/h, chuva 0 %, UV 2"
+      },
+      {
+       "Hora": "13h",
+       "Temperatura": "15",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13h: 15 °C, vento 4 km/h, chuva 0 %, UV 3"
+      },
+      {
+       "Hora": "14h",
+       "Temperatura": "14",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": true,
+       "Descricao": "14h: 14 °C, vento 3 km/h, chuva 0 %, UV 2"
+      },
+      {
+       "Hora": "15h",
+       "Temperatura": "14",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15h: 14 °C, vento 3 km/h, chuva 0 %, UV 2"
+      },
+      {
+       "Hora": "16h",
+       "Temperatura": "13",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16h: 13 °C, vento 3 km/h, chuva 0 %, UV 1"
+      },
+      {
+       "Hora": "17h",
+       "Temperatura": "12",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17h: 12 °C, vento 3 km/h, chuva 0 %, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    }
+   }
+  }
+ },
+ {
+  "caso": "Praia Fluvial de Piódão (fluvial)",
+  "lingua": "en-GB",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=40.229537&longitude=-7.826276&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "7 °C, mostly clear",
+   "MinimaMaxima": "5 / 11 °C",
+   "Vento": "5 km/h",
+   "IndiceUV": "2 (low)",
+   "Ondas": "",
+   "Agua": "",
+   "MareCheia": "",
+   "MareVazia": "",
+   "NascerSol": "07:52",
+   "PorSol": "17:12",
+   "Dias": [
+    {
+     "Dia": "Today",
+     "Resumo": "Overcast",
+     "Maxima": "11 °C",
+     "Detalhe": "Wind 8 km/h · UV 2"
+    },
+    {
+     "Dia": "Tomorrow",
+     "Resumo": "Overcast",
+     "Maxima": "15 °C",
+     "Detalhe": "Wind 8 km/h · UV 3"
+    },
+    {
+     "Dia": "Tuesday, 29/12",
+     "Resumo": "Overcast",
+     "Maxima": "15 °C",
+     "Detalhe": "Wind 8 km/h · UV 3"
+    },
+    {
+     "Dia": "Wednesday, 30/12",
+     "Resumo": "Rain",
+     "Maxima": "10 °C",
+     "Detalhe": "Wind 11 km/h · UV 2"
+    },
+    {
+     "Dia": "Thursday, 31/12",
+     "Resumo": "Overcast",
+     "Maxima": "7 °C",
+     "Detalhe": "Wind 22 km/h · UV 2"
+    },
+    {
+     "Dia": "Friday, 01/01",
+     "Resumo": "Overcast",
+     "Maxima": "9 °C",
+     "Detalhe": "Wind 19 km/h · UV 2"
+    },
+    {
+     "Dia": "Saturday, 02/01",
+     "Resumo": "Rain",
+     "Maxima": "12 °C",
+     "Detalhe": "Wind 21 km/h · UV 1"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "12:00 to 15:00",
+     "Detalhe": "14 °C · wind up to 4 km/h · rain 0% · UV up to 3",
+     "Aviso": "Even so, expect cool weather.",
+     "Horas": [
+      {
+       "Hora": "8:00",
+       "Temperatura": "7",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8:00: 7 °C, wind 6 km/h, rain 0%, UV 0"
+      },
+      {
+       "Hora": "9:00",
+       "Temperatura": "8",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9:00: 8 °C, wind 6 km/h, rain 0%, UV 0"
+      },
+      {
+       "Hora": "10:00",
+       "Temperatura": "11",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10:00: 11 °C, wind 4 km/h, rain 0%, UV 1"
+      },
+      {
+       "Hora": "11:00",
+       "Temperatura": "13",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11:00: 13 °C, wind 3 km/h, rain 0%, UV 2"
+      },
+      {
+       "Hora": "12:00",
+       "Temperatura": "15",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": true,
+       "Descricao": "12:00: 15 °C, wind 3 km/h, rain 0%, UV 2"
+      },
+      {
+       "Hora": "13:00",
+       "Temperatura": "15",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13:00: 15 °C, wind 4 km/h, rain 0%, UV 3"
+      },
+      {
+       "Hora": "14:00",
+       "Temperatura": "14",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": true,
+       "Descricao": "14:00: 14 °C, wind 3 km/h, rain 0%, UV 2"
+      },
+      {
+       "Hora": "15:00",
+       "Temperatura": "14",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15:00: 14 °C, wind 3 km/h, rain 0%, UV 2"
+      },
+      {
+       "Hora": "16:00",
+       "Temperatura": "13",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16:00: 13 °C, wind 3 km/h, rain 0%, UV 1"
+      },
+      {
+       "Hora": "17:00",
+       "Temperatura": "12",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17:00: 12 °C, wind 3 km/h, rain 0%, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    }
+   }
+  }
+ },
+ {
+  "caso": "Praia Fluvial de Piódão (fluvial)",
+  "lingua": "es-ES",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=40.229537&longitude=-7.826276&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "7 °C, poco nuboso",
+   "MinimaMaxima": "5 / 11 °C",
+   "Vento": "5 km/h",
+   "IndiceUV": "2 (bajo)",
+   "Ondas": "",
+   "Agua": "",
+   "MareCheia": "",
+   "MareVazia": "",
+   "NascerSol": "07:52",
+   "PorSol": "17:12",
+   "Dias": [
+    {
+     "Dia": "Hoy",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "11 °C",
+     "Detalhe": "Viento 8 km/h · UV 2"
+    },
+    {
+     "Dia": "Mañana",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "15 °C",
+     "Detalhe": "Viento 8 km/h · UV 3"
+    },
+    {
+     "Dia": "Martes, 29/12",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "15 °C",
+     "Detalhe": "Viento 8 km/h · UV 3"
+    },
+    {
+     "Dia": "Miércoles, 30/12",
+     "Resumo": "Lluvia",
+     "Maxima": "10 °C",
+     "Detalhe": "Viento 11 km/h · UV 2"
+    },
+    {
+     "Dia": "Jueves, 31/12",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "7 °C",
+     "Detalhe": "Viento 22 km/h · UV 2"
+    },
+    {
+     "Dia": "Viernes, 01/01",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "9 °C",
+     "Detalhe": "Viento 19 km/h · UV 2"
+    },
+    {
+     "Dia": "Sábado, 02/01",
+     "Resumo": "Lluvia",
+     "Maxima": "12 °C",
+     "Detalhe": "Viento 21 km/h · UV 1"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "de 12 a 15 h",
+     "Detalhe": "14 °C · viento hasta 4 km/h · lluvia 0 % · UV hasta 3",
+     "Aviso": "Aun así, cuente con tiempo fresco.",
+     "Horas": [
+      {
+       "Hora": "8 h",
+       "Temperatura": "7",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8 h: 7 °C, viento 6 km/h, lluvia 0 %, UV 0"
+      },
+      {
+       "Hora": "9 h",
+       "Temperatura": "8",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9 h: 8 °C, viento 6 km/h, lluvia 0 %, UV 0"
+      },
+      {
+       "Hora": "10 h",
+       "Temperatura": "11",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10 h: 11 °C, viento 4 km/h, lluvia 0 %, UV 1"
+      },
+      {
+       "Hora": "11 h",
+       "Temperatura": "13",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11 h: 13 °C, viento 3 km/h, lluvia 0 %, UV 2"
+      },
+      {
+       "Hora": "12 h",
+       "Temperatura": "15",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": true,
+       "Descricao": "12 h: 15 °C, viento 3 km/h, lluvia 0 %, UV 2"
+      },
+      {
+       "Hora": "13 h",
+       "Temperatura": "15",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13 h: 15 °C, viento 4 km/h, lluvia 0 %, UV 3"
+      },
+      {
+       "Hora": "14 h",
+       "Temperatura": "14",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": true,
+       "Descricao": "14 h: 14 °C, viento 3 km/h, lluvia 0 %, UV 2"
+      },
+      {
+       "Hora": "15 h",
+       "Temperatura": "14",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15 h: 14 °C, viento 3 km/h, lluvia 0 %, UV 2"
+      },
+      {
+       "Hora": "16 h",
+       "Temperatura": "13",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16 h: 13 °C, viento 3 km/h, lluvia 0 %, UV 1"
+      },
+      {
+       "Hora": "17 h",
+       "Temperatura": "12",
+       "Vento": "3",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17 h: 12 °C, viento 3 km/h, lluvia 0 %, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    }
+   }
+  }
+ },
+ {
+  "caso": "Praia da Falésia, com o serviço do mar em baixo",
+  "lingua": "pt-PT",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=37.083398&longitude=-8.159139&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7",
+   "https://marine-api.open-meteo.com/v1/marine?latitude=37.083398&longitude=-8.159139&current=wave_height,sea_surface_temperature&hourly=sea_level_height_msl,wave_height,wave_period,wave_direction&timezone=auto&timeformat=unixtime&forecast_days=3"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "15 °C, céu limpo",
+   "MinimaMaxima": "12 / 20 °C",
+   "Vento": "8 km/h",
+   "IndiceUV": "3 (moderado)",
+   "Ondas": "",
+   "Agua": "",
+   "MareCheia": "",
+   "MareVazia": "",
+   "NascerSol": "07:44",
+   "PorSol": "17:22",
+   "Dias": [
+    {
+     "Dia": "Hoje",
+     "Resumo": "Céu pouco nublado",
+     "Maxima": "20 °C",
+     "Detalhe": "Vento 13 km/h · UV 3"
+    },
+    {
+     "Dia": "Amanhã",
+     "Resumo": "Parcialmente nublado",
+     "Maxima": "18 °C",
+     "Detalhe": "Vento 17 km/h · UV 3"
+    },
+    {
+     "Dia": "Terça, 29/12",
+     "Resumo": "Céu encoberto",
+     "Maxima": "17 °C",
+     "Detalhe": "Vento 11 km/h · UV 3"
+    },
+    {
+     "Dia": "Quarta, 30/12",
+     "Resumo": "Céu encoberto",
+     "Maxima": "16 °C",
+     "Detalhe": "Vento 12 km/h · UV 3"
+    },
+    {
+     "Dia": "Quinta, 31/12",
+     "Resumo": "Céu encoberto",
+     "Maxima": "16 °C",
+     "Detalhe": "Vento 21 km/h · UV 3"
+    },
+    {
+     "Dia": "Sexta, 01/01",
+     "Resumo": "Parcialmente nublado",
+     "Maxima": "15 °C",
+     "Detalhe": "Vento 16 km/h · UV 3"
+    },
+    {
+     "Dia": "Sábado, 02/01",
+     "Resumo": "Céu encoberto",
+     "Maxima": "17 °C",
+     "Detalhe": "Vento 21 km/h · UV 3"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "das 12h às 15h",
+     "Detalhe": "18 °C · vento até 16 km/h · chuva 0 % · UV até 3",
+     "Aviso": "Mesmo assim, conte com tempo fresco.",
+     "Horas": [
+      {
+       "Hora": "8h",
+       "Temperatura": "10",
+       "Vento": "7",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8h: 10 °C, vento 7 km/h, chuva 0 %, UV 0"
+      },
+      {
+       "Hora": "9h",
+       "Temperatura": "11",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9h: 11 °C, vento 6 km/h, chuva 0 %, UV 0"
+      },
+      {
+       "Hora": "10h",
+       "Temperatura": "13",
+       "Vento": "5",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10h: 13 °C, vento 5 km/h, chuva 0 %, UV 1"
+      },
+      {
+       "Hora": "11h",
+       "Temperatura": "16",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11h: 16 °C, vento 4 km/h, chuva 0 %, UV 2"
+      },
+      {
+       "Hora": "12h",
+       "Temperatura": "18",
+       "Vento": "13",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "12h: 18 °C, vento 13 km/h, chuva 0 %, UV 3"
+      },
+      {
+       "Hora": "13h",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13h: 18 °C, vento 16 km/h, chuva 0 %, UV 3"
+      },
+      {
+       "Hora": "14h",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "14h: 18 °C, vento 16 km/h, chuva 0 %, UV 3"
+      },
+      {
+       "Hora": "15h",
+       "Temperatura": "17",
+       "Vento": "17",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15h: 17 °C, vento 17 km/h, chuva 0 %, UV 2"
+      },
+      {
+       "Hora": "16h",
+       "Temperatura": "16",
+       "Vento": "15",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16h: 16 °C, vento 15 km/h, chuva 0 %, UV 1"
+      },
+      {
+       "Hora": "17h",
+       "Temperatura": "15",
+       "Vento": "10",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17h: 15 °C, vento 10 km/h, chuva 0 %, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    }
+   }
+  }
+ },
+ {
+  "caso": "Praia da Falésia, com o serviço do mar em baixo",
+  "lingua": "en-GB",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=37.083398&longitude=-8.159139&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7",
+   "https://marine-api.open-meteo.com/v1/marine?latitude=37.083398&longitude=-8.159139&current=wave_height,sea_surface_temperature&hourly=sea_level_height_msl,wave_height,wave_period,wave_direction&timezone=auto&timeformat=unixtime&forecast_days=3"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "15 °C, clear sky",
+   "MinimaMaxima": "12 / 20 °C",
+   "Vento": "8 km/h",
+   "IndiceUV": "3 (moderate)",
+   "Ondas": "",
+   "Agua": "",
+   "MareCheia": "",
+   "MareVazia": "",
+   "NascerSol": "07:44",
+   "PorSol": "17:22",
+   "Dias": [
+    {
+     "Dia": "Today",
+     "Resumo": "Mostly clear",
+     "Maxima": "20 °C",
+     "Detalhe": "Wind 13 km/h · UV 3"
+    },
+    {
+     "Dia": "Tomorrow",
+     "Resumo": "Partly cloudy",
+     "Maxima": "18 °C",
+     "Detalhe": "Wind 17 km/h · UV 3"
+    },
+    {
+     "Dia": "Tuesday, 29/12",
+     "Resumo": "Overcast",
+     "Maxima": "17 °C",
+     "Detalhe": "Wind 11 km/h · UV 3"
+    },
+    {
+     "Dia": "Wednesday, 30/12",
+     "Resumo": "Overcast",
+     "Maxima": "16 °C",
+     "Detalhe": "Wind 12 km/h · UV 3"
+    },
+    {
+     "Dia": "Thursday, 31/12",
+     "Resumo": "Overcast",
+     "Maxima": "16 °C",
+     "Detalhe": "Wind 21 km/h · UV 3"
+    },
+    {
+     "Dia": "Friday, 01/01",
+     "Resumo": "Partly cloudy",
+     "Maxima": "15 °C",
+     "Detalhe": "Wind 16 km/h · UV 3"
+    },
+    {
+     "Dia": "Saturday, 02/01",
+     "Resumo": "Overcast",
+     "Maxima": "17 °C",
+     "Detalhe": "Wind 21 km/h · UV 3"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "12:00 to 15:00",
+     "Detalhe": "18 °C · wind up to 16 km/h · rain 0% · UV up to 3",
+     "Aviso": "Even so, expect cool weather.",
+     "Horas": [
+      {
+       "Hora": "8:00",
+       "Temperatura": "10",
+       "Vento": "7",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8:00: 10 °C, wind 7 km/h, rain 0%, UV 0"
+      },
+      {
+       "Hora": "9:00",
+       "Temperatura": "11",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9:00: 11 °C, wind 6 km/h, rain 0%, UV 0"
+      },
+      {
+       "Hora": "10:00",
+       "Temperatura": "13",
+       "Vento": "5",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10:00: 13 °C, wind 5 km/h, rain 0%, UV 1"
+      },
+      {
+       "Hora": "11:00",
+       "Temperatura": "16",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11:00: 16 °C, wind 4 km/h, rain 0%, UV 2"
+      },
+      {
+       "Hora": "12:00",
+       "Temperatura": "18",
+       "Vento": "13",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "12:00: 18 °C, wind 13 km/h, rain 0%, UV 3"
+      },
+      {
+       "Hora": "13:00",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13:00: 18 °C, wind 16 km/h, rain 0%, UV 3"
+      },
+      {
+       "Hora": "14:00",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "14:00: 18 °C, wind 16 km/h, rain 0%, UV 3"
+      },
+      {
+       "Hora": "15:00",
+       "Temperatura": "17",
+       "Vento": "17",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15:00: 17 °C, wind 17 km/h, rain 0%, UV 2"
+      },
+      {
+       "Hora": "16:00",
+       "Temperatura": "16",
+       "Vento": "15",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16:00: 16 °C, wind 15 km/h, rain 0%, UV 1"
+      },
+      {
+       "Hora": "17:00",
+       "Temperatura": "15",
+       "Vento": "10",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17:00: 15 °C, wind 10 km/h, rain 0%, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    }
+   }
+  }
+ },
+ {
+  "caso": "Praia da Falésia, com o serviço do mar em baixo",
+  "lingua": "es-ES",
+  "agora": "2026-12-27T18:51:18.555Z",
+  "pedidos": [
+   "https://api.open-meteo.com/v1/forecast?latitude=37.083398&longitude=-8.159139&current=temperature_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max,uv_index_max,sunrise,sunset&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,uv_index,is_day&forecast_hours=48&timezone=auto&forecast_days=7",
+   "https://marine-api.open-meteo.com/v1/marine?latitude=37.083398&longitude=-8.159139&current=wave_height,sea_surface_temperature&hourly=sea_level_height_msl,wave_height,wave_period,wave_direction&timezone=auto&timeformat=unixtime&forecast_days=3"
+  ],
+  "esperado": {
+   "Lido": true,
+   "Agora": "15 °C, cielo despejado",
+   "MinimaMaxima": "12 / 20 °C",
+   "Vento": "8 km/h",
+   "IndiceUV": "3 (moderado)",
+   "Ondas": "",
+   "Agua": "",
+   "MareCheia": "",
+   "MareVazia": "",
+   "NascerSol": "07:44",
+   "PorSol": "17:22",
+   "Dias": [
+    {
+     "Dia": "Hoy",
+     "Resumo": "Poco nuboso",
+     "Maxima": "20 °C",
+     "Detalhe": "Viento 13 km/h · UV 3"
+    },
+    {
+     "Dia": "Mañana",
+     "Resumo": "Parcialmente nublado",
+     "Maxima": "18 °C",
+     "Detalhe": "Viento 17 km/h · UV 3"
+    },
+    {
+     "Dia": "Martes, 29/12",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "17 °C",
+     "Detalhe": "Viento 11 km/h · UV 3"
+    },
+    {
+     "Dia": "Miércoles, 30/12",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "16 °C",
+     "Detalhe": "Viento 12 km/h · UV 3"
+    },
+    {
+     "Dia": "Jueves, 31/12",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "16 °C",
+     "Detalhe": "Viento 21 km/h · UV 3"
+    },
+    {
+     "Dia": "Viernes, 01/01",
+     "Resumo": "Parcialmente nublado",
+     "Maxima": "15 °C",
+     "Detalhe": "Viento 16 km/h · UV 3"
+    },
+    {
+     "Dia": "Sábado, 02/01",
+     "Resumo": "Cielo cubierto",
+     "Maxima": "17 °C",
+     "Detalhe": "Viento 21 km/h · UV 3"
+    }
+   ],
+   "Horas": {
+    "Hoje": {
+     "Titulo": "",
+     "Detalhe": "",
+     "Aviso": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Titulo": "de 12 a 15 h",
+     "Detalhe": "18 °C · viento hasta 16 km/h · lluvia 0 % · UV hasta 3",
+     "Aviso": "Aun así, cuente con tiempo fresco.",
+     "Horas": [
+      {
+       "Hora": "8 h",
+       "Temperatura": "10",
+       "Vento": "7",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "8 h: 10 °C, viento 7 km/h, lluvia 0 %, UV 0"
+      },
+      {
+       "Hora": "9 h",
+       "Temperatura": "11",
+       "Vento": "6",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "9 h: 11 °C, viento 6 km/h, lluvia 0 %, UV 0"
+      },
+      {
+       "Hora": "10 h",
+       "Temperatura": "13",
+       "Vento": "5",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "10 h: 13 °C, viento 5 km/h, lluvia 0 %, UV 1"
+      },
+      {
+       "Hora": "11 h",
+       "Temperatura": "16",
+       "Vento": "4",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "11 h: 16 °C, viento 4 km/h, lluvia 0 %, UV 2"
+      },
+      {
+       "Hora": "12 h",
+       "Temperatura": "18",
+       "Vento": "13",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "12 h: 18 °C, viento 13 km/h, lluvia 0 %, UV 3"
+      },
+      {
+       "Hora": "13 h",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "13 h: 18 °C, viento 16 km/h, lluvia 0 %, UV 3"
+      },
+      {
+       "Hora": "14 h",
+       "Temperatura": "18",
+       "Vento": "16",
+       "Chuva": "0",
+       "UV": "3",
+       "Boa": true,
+       "Descricao": "14 h: 18 °C, viento 16 km/h, lluvia 0 %, UV 3"
+      },
+      {
+       "Hora": "15 h",
+       "Temperatura": "17",
+       "Vento": "17",
+       "Chuva": "0",
+       "UV": "2",
+       "Boa": false,
+       "Descricao": "15 h: 17 °C, viento 17 km/h, lluvia 0 %, UV 2"
+      },
+      {
+       "Hora": "16 h",
+       "Temperatura": "16",
+       "Vento": "15",
+       "Chuva": "0",
+       "UV": "1",
+       "Boa": false,
+       "Descricao": "16 h: 16 °C, viento 15 km/h, lluvia 0 %, UV 1"
+      },
+      {
+       "Hora": "17 h",
+       "Temperatura": "15",
+       "Vento": "10",
+       "Chuva": "0",
+       "UV": "0",
+       "Boa": false,
+       "Descricao": "17 h: 15 °C, viento 10 km/h, lluvia 0 %, UV 0"
+      }
+     ]
+    }
+   },
+   "Surf": {
+    "Hoje": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    },
+    "Amanha": {
+     "Resumo": "",
+     "Detalhe": "",
+     "Horas": []
+    }
+   }
+  }
+ }
+]

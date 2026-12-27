@@ -1,0 +1,98 @@
+[
+ {
+  "text": "",
+  "awarenessTypeName": "Agitação Marítima",
+  "idAreaAviso": "BGC",
+  "startTime": "2026-12-27T17:12:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T17:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Nevoeiro",
+  "idAreaAviso": "BGC",
+  "startTime": "2026-12-27T17:12:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T17:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Tempo Quente",
+  "idAreaAviso": "BGC",
+  "startTime": "2026-12-27T17:12:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T17:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Tempo Frio",
+  "idAreaAviso": "BGC",
+  "startTime": "2026-12-27T17:12:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T17:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Precipitação",
+  "idAreaAviso": "BGC",
+  "startTime": "2026-12-27T17:12:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T17:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Neve",
+  "idAreaAviso": "BGC",
+  "startTime": "2026-12-27T17:12:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T17:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Trovoada",
+  "idAreaAviso": "BGC",
+  "startTime": "2026-12-27T17:12:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T17:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Vento",
+  "idAreaAviso": "BGC",
+  "startTime": "2026-12-27T17:12:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T17:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Agitação Marítima",
+  "idAreaAviso": "ACE",
+  "startTime": "2026-12-27T10:25:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T10:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Nevoeiro",
+  "idAreaAviso": "ACE",
+  "startTime": "2026-12-27T10:25:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T10:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Tempo Quente",
+  "idAreaAviso": "ACE",
+  "startTime": "2026-12-27T10:25:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T10:00:00"
+ },
+ {
+  "text": "",
+  "awarenessTypeName": "Tempo Frio",
+  "idAreaAviso": "ACE",
+  "startTime": "2026-12-27T10:25:00",
+  "awarenessLevelID": "green",
+  "endTime": "2026-12-30T10:00:00"
+ }
+]

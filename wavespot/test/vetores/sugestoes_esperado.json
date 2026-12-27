@@ -1,0 +1,832 @@
+[
+ {
+  "centro": "peniche",
+  "raioKm": 40,
+  "dia": "hoje",
+  "lingua": "pt-PT",
+  "pedido": "https://api.open-meteo.com/v1/forecast?latitude=39.3619,39.3276,39.3444,39.3687,39.3646,39.4310,39.3536,39.3604,39.5092,39.3502,39.3112,39.3647&longitude=-9.3687,-9.3592,-9.3631,-9.3781,-9.3730,-9.2321,-9.3887,-9.3626,-9.1352,-9.3669,-9.3467,-9.3433&current=temperature_2m,wind_speed_10m,weather_code&timezone=auto",
+  "resposta": [
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.03409385681152344,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 14.3,
+     "wind_speed_10m": 31.6,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.312973,
+    "longitude": -9.322991,
+    "generationtime_ms": 0.02574920654296875,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 1,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 13.8,
+     "wind_speed_10m": 27,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.02384185791015625,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 2,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 14.3,
+     "wind_speed_10m": 31.6,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.021576881408691406,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 3,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 14.3,
+     "wind_speed_10m": 31.6,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.021338462829589844,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 4,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 14.3,
+     "wind_speed_10m": 31.6,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.37983,
+    "longitude": -9.217881,
+    "generationtime_ms": 0.021219253540039062,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 2,
+    "location_id": 5,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 13.6,
+     "wind_speed_10m": 21,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.02110004425048828,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 11,
+    "location_id": 6,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 14.3,
+     "wind_speed_10m": 31.6,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.022172927856445312,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 7,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 14.3,
+     "wind_speed_10m": 31.6,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.49199,
+    "longitude": -9.124906,
+    "generationtime_ms": 0.02396106719970703,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 8,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 13.5,
+     "wind_speed_10m": 19.7,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.021219253540039062,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 9,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 14.3,
+     "wind_speed_10m": 31.6,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.312973,
+    "longitude": -9.322991,
+    "generationtime_ms": 0.021696090698242188,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 10,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 13.8,
+     "wind_speed_10m": 27,
+     "weather_code": 2
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.02086162567138672,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 11,
+    "current_units": {
+     "time": "iso8601",
+     "interval": "seconds",
+     "temperature_2m": "°C",
+     "wind_speed_10m": "km/h",
+     "weather_code": "wmo code"
+    },
+    "current": {
+     "time": "2026-12-27T18:45",
+     "interval": 900,
+     "temperature_2m": 14.3,
+     "wind_speed_10m": 31.6,
+     "weather_code": 2
+    }
+   }
+  ],
+  "esperado": [
+   {
+    "Id": 23,
+    "NomePraia": "Praia da Foz do Arelho",
+    "Distancia": 15.43,
+    "BeachScore": 8.77552331,
+    "Tempo": "14 °C, parcialmente nublado · vento 21 km/h"
+   },
+   {
+    "Id": 1,
+    "NomePraia": "Praia de São Martinho do Porto",
+    "Distancia": 27.376,
+    "BeachScore": 9.88796423,
+    "Tempo": "14 °C, parcialmente nublado · vento 20 km/h"
+   },
+   {
+    "Id": 132,
+    "NomePraia": "Praia da Consolação",
+    "Distancia": 3.673,
+    "BeachScore": 7.78295428,
+    "Tempo": "14 °C, parcialmente nublado · vento 27 km/h"
+   }
+  ]
+ },
+ {
+  "centro": "peniche",
+  "raioKm": 40,
+  "dia": "hoje",
+  "lingua": "en-GB",
+  "pedido": "https://api.open-meteo.com/v1/forecast?latitude=39.3619,39.3276,39.3444,39.3687,39.3646,39.4310,39.3536,39.3604,39.5092,39.3502,39.3112,39.3647&longitude=-9.3687,-9.3592,-9.3631,-9.3781,-9.3730,-9.2321,-9.3887,-9.3626,-9.1352,-9.3669,-9.3467,-9.3433&current=temperature_2m,wind_speed_10m,weather_code&timezone=auto",
+  "esperado": [
+   {
+    "Id": 23,
+    "NomePraia": "Praia da Foz do Arelho",
+    "Distancia": 15.43,
+    "BeachScore": 8.77552331,
+    "Tempo": "14 °C, partly cloudy · wind 21 km/h"
+   },
+   {
+    "Id": 1,
+    "NomePraia": "Praia de São Martinho do Porto",
+    "Distancia": 27.376,
+    "BeachScore": 9.88796423,
+    "Tempo": "14 °C, partly cloudy · wind 20 km/h"
+   },
+   {
+    "Id": 132,
+    "NomePraia": "Praia da Consolação",
+    "Distancia": 3.673,
+    "BeachScore": 7.78295428,
+    "Tempo": "14 °C, partly cloudy · wind 27 km/h"
+   }
+  ]
+ },
+ {
+  "centro": "peniche",
+  "raioKm": 40,
+  "dia": "hoje",
+  "lingua": "es-ES",
+  "pedido": "https://api.open-meteo.com/v1/forecast?latitude=39.3619,39.3276,39.3444,39.3687,39.3646,39.4310,39.3536,39.3604,39.5092,39.3502,39.3112,39.3647&longitude=-9.3687,-9.3592,-9.3631,-9.3781,-9.3730,-9.2321,-9.3887,-9.3626,-9.1352,-9.3669,-9.3467,-9.3433&current=temperature_2m,wind_speed_10m,weather_code&timezone=auto",
+  "esperado": [
+   {
+    "Id": 23,
+    "NomePraia": "Praia da Foz do Arelho",
+    "Distancia": 15.43,
+    "BeachScore": 8.77552331,
+    "Tempo": "14 °C, parcialmente nublado · viento 21 km/h"
+   },
+   {
+    "Id": 1,
+    "NomePraia": "Praia de São Martinho do Porto",
+    "Distancia": 27.376,
+    "BeachScore": 9.88796423,
+    "Tempo": "14 °C, parcialmente nublado · viento 20 km/h"
+   },
+   {
+    "Id": 132,
+    "NomePraia": "Praia da Consolação",
+    "Distancia": 3.673,
+    "BeachScore": 7.78295428,
+    "Tempo": "14 °C, parcialmente nublado · viento 27 km/h"
+   }
+  ]
+ },
+ {
+  "centro": "peniche",
+  "raioKm": 40,
+  "dia": "2026-12-28",
+  "lingua": "pt-PT",
+  "pedido": "https://api.open-meteo.com/v1/forecast?latitude=39.3619,39.3276,39.3444,39.3687,39.3646,39.4310,39.3536,39.3604,39.5092,39.3502,39.3112,39.3647&longitude=-9.3687,-9.3592,-9.3631,-9.3781,-9.3730,-9.2321,-9.3887,-9.3626,-9.1352,-9.3669,-9.3467,-9.3433&daily=temperature_2m_max,wind_speed_10m_max,weather_code&start_date=2026-12-28&end_date=2026-12-28&timezone=auto",
+  "resposta": [
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.05745887756347656,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      15.6
+     ],
+     "wind_speed_10m_max": [
+      18.1
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.312973,
+    "longitude": -9.322991,
+    "generationtime_ms": 0.056624412536621094,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 1,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      16.9
+     ],
+     "wind_speed_10m_max": [
+      16
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.045299530029296875,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 2,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      15.6
+     ],
+     "wind_speed_10m_max": [
+      18.1
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.04601478576660156,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 3,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      15.6
+     ],
+     "wind_speed_10m_max": [
+      18.1
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.03528594970703125,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 4,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      15.6
+     ],
+     "wind_speed_10m_max": [
+      18.1
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.37983,
+    "longitude": -9.217881,
+    "generationtime_ms": 0.028848648071289062,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 2,
+    "location_id": 5,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      17.4
+     ],
+     "wind_speed_10m_max": [
+      9.7
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.027060508728027344,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 11,
+    "location_id": 6,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      15.5
+     ],
+     "wind_speed_10m_max": [
+      18.1
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.02586841583251953,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 7,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      15.6
+     ],
+     "wind_speed_10m_max": [
+      18.1
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.49199,
+    "longitude": -9.124906,
+    "generationtime_ms": 0.039458274841308594,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 8,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      16.6
+     ],
+     "wind_speed_10m_max": [
+      8.7
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.028252601623535156,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 9,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      15.6
+     ],
+     "wind_speed_10m_max": [
+      18.1
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.312973,
+    "longitude": -9.322991,
+    "generationtime_ms": 0.02777576446533203,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 10,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      16.9
+     ],
+     "wind_speed_10m_max": [
+      16
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   },
+   {
+    "latitude": 39.371773,
+    "longitude": -9.33009,
+    "generationtime_ms": 0.02765655517578125,
+    "utc_offset_seconds": 0,
+    "timezone": "Europe/Lisbon",
+    "timezone_abbreviation": "GMT",
+    "elevation": 0,
+    "location_id": 11,
+    "daily_units": {
+     "time": "iso8601",
+     "temperature_2m_max": "°C",
+     "wind_speed_10m_max": "km/h",
+     "weather_code": "wmo code"
+    },
+    "daily": {
+     "time": [
+      "2026-12-28"
+     ],
+     "temperature_2m_max": [
+      15.6
+     ],
+     "wind_speed_10m_max": [
+      18.1
+     ],
+     "weather_code": [
+      2
+     ]
+    }
+   }
+  ],
+  "esperado": [
+   {
+    "Id": 23,
+    "NomePraia": "Praia da Foz do Arelho",
+    "Distancia": 15.43,
+    "BeachScore": 8.77552331,
+    "Tempo": "Máxima de 17 °C, parcialmente nublado · vento até 10 km/h"
+   },
+   {
+    "Id": 104,
+    "NomePraia": "Praia de Peniche de Cima",
+    "Distancia": 1.28,
+    "BeachScore": 7.99170248,
+    "Tempo": "Máxima de 16 °C, parcialmente nublado · vento até 18 km/h"
+   },
+   {
+    "Id": 1,
+    "NomePraia": "Praia de São Martinho do Porto",
+    "Distancia": 27.376,
+    "BeachScore": 9.88796423,
+    "Tempo": "Máxima de 17 °C, parcialmente nublado · vento até 9 km/h"
+   }
+  ]
+ },
+ {
+  "centro": "peniche",
+  "raioKm": 40,
+  "dia": "2026-12-28",
+  "lingua": "en-GB",
+  "pedido": "https://api.open-meteo.com/v1/forecast?latitude=39.3619,39.3276,39.3444,39.3687,39.3646,39.4310,39.3536,39.3604,39.5092,39.3502,39.3112,39.3647&longitude=-9.3687,-9.3592,-9.3631,-9.3781,-9.3730,-9.2321,-9.3887,-9.3626,-9.1352,-9.3669,-9.3467,-9.3433&daily=temperature_2m_max,wind_speed_10m_max,weather_code&start_date=2026-12-28&end_date=2026-12-28&timezone=auto",
+  "esperado": [
+   {
+    "Id": 23,
+    "NomePraia": "Praia da Foz do Arelho",
+    "Distancia": 15.43,
+    "BeachScore": 8.77552331,
+    "Tempo": "High of 17 °C, partly cloudy · wind up to 10 km/h"
+   },
+   {
+    "Id": 104,
+    "NomePraia": "Praia de Peniche de Cima",
+    "Distancia": 1.28,
+    "BeachScore": 7.99170248,
+    "Tempo": "High of 16 °C, partly cloudy · wind up to 18 km/h"
+   },
+   {
+    "Id": 1,
+    "NomePraia": "Praia de São Martinho do Porto",
+    "Distancia": 27.376,
+    "BeachScore": 9.88796423,
+    "Tempo": "High of 17 °C, partly cloudy · wind up to 9 km/h"
+   }
+  ]
+ },
+ {
+  "centro": "peniche",
+  "raioKm": 40,
+  "dia": "2026-12-28",
+  "lingua": "es-ES",
+  "pedido": "https://api.open-meteo.com/v1/forecast?latitude=39.3619,39.3276,39.3444,39.3687,39.3646,39.4310,39.3536,39.3604,39.5092,39.3502,39.3112,39.3647&longitude=-9.3687,-9.3592,-9.3631,-9.3781,-9.3730,-9.2321,-9.3887,-9.3626,-9.1352,-9.3669,-9.3467,-9.3433&daily=temperature_2m_max,wind_speed_10m_max,weather_code&start_date=2026-12-28&end_date=2026-12-28&timezone=auto",
+  "esperado": [
+   {
+    "Id": 23,
+    "NomePraia": "Praia da Foz do Arelho",
+    "Distancia": 15.43,
+    "BeachScore": 8.77552331,
+    "Tempo": "Máxima de 17 °C, parcialmente nublado · viento hasta 10 km/h"
+   },
+   {
+    "Id": 104,
+    "NomePraia": "Praia de Peniche de Cima",
+    "Distancia": 1.28,
+    "BeachScore": 7.99170248,
+    "Tempo": "Máxima de 16 °C, parcialmente nublado · viento hasta 18 km/h"
+   },
+   {
+    "Id": 1,
+    "NomePraia": "Praia de São Martinho do Porto",
+    "Distancia": 27.376,
+    "BeachScore": 9.88796423,
+    "Tempo": "Máxima de 17 °C, parcialmente nublado · viento hasta 9 km/h"
+   }
+  ]
+ }
+]
